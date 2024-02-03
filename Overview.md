@@ -13,8 +13,10 @@ C4InterFlow is a comprehensive toolchain designed for Software Engineers, Archit
 
 ## Main Features
 
-- **Architecture as Code Generation:** From .NET source code and Excel/CSV repositories.
-- **Diagram Generation:** Produce detailed C4 and Sequence diagrams at multiple granularity levels.
+* **Architecture as Code Generation:** From .NET source code and Excel/CSV repositories.
+* **Diagram Generation:** Produce detailed C4 and Sequence diagrams at multiple granularity levels.
+  * Levels of details: Context, Container and Component
+  * Scopes: all Software Systems, per Software System, per Software System Interface, par Container, per Container Interface, per Component and per Component Interface
 - **Querying Capability:** Investigate dependencies between interfaces using a JSON Path-like syntax.
 - **Custom Diagrams:** Generate tailored diagrams based on specific query results.
 - **Business Process Description:** Define processes through Activities and their interaction with Interfaces.
