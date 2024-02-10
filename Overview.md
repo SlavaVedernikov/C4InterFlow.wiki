@@ -1,6 +1,6 @@
-# Overview of C4InterFlow
+# Overview
 
-## Description
+## What is C4InterFlow?
 
 **C4InterFlow** is a comprehensive **Application Architecture** focused **toolchain** designed for anyone in your organisation, who wants to either **contribute** to or **explore** the **Application Architecture documentation**. For example Software Engineers and Architects can contribute to populating an **Architecture Catalogue** and writing (or generating) **Architecture as Code** (AaC). Product Owners, QA and any other team members on the other hand, may want to explore the Application Architecture by browsing various **automatically generated diagrams** (e.g. C4, Sequence etc.) as well as **querying** Application Architecture (e.g. to find dependencies).
 
@@ -15,6 +15,9 @@ C4InterFlow offers versatile capabilities including:
   - Manual creation of **Business Process as Code** in **C#** or **YAML**.
   - Automatic **Generation** of **Business Process as Code** in C# or YAML from **Excel/CSV Architecture Catalogue**.
 
+## Concepts
+
+### Architecture
 ## System Requirements
 
 - Java PlantUML .jar (embedded within the project).
