@@ -2,24 +2,15 @@
 
 ## Description
 
-C4InterFlow is a comprehensive toolchain designed for Software Engineers, Architects, Product Owners, and QA teams. It streamlines the generation of Architecture as Code from .NET source code and Excel/CSV Architecture Repositories, supporting both C# and YAML formats. The toolchain offers versatile capabilities including:
+C4InterFlow is a comprehensive Application Architecture focused toolchain designed for anyone in your organisation, who wants to either contribute to or just to explore Application Architecture documentation. For example Software Engineers and Architects can contribute to populating an Architecture Catalogue and writing (or generating) Architecture as Code (AaC). Product Owners, QA and any other team members on the other hand, may want to explore the Application Architecture by browsing various automatically generated diagrams (e.g. C4, Sequence etc.) as well as querying it (e.g. to find dependencies).
 
-- Generation of Architecture as Code from .NET and Excel/CSV sources.
+C4InterFlow offers versatile capabilities including:
 - Manual creation of Architecture as Code in C# or YAML.
-- Generation of detailed C4 and Sequence diagrams at various levels and scopes.
-- Advanced querying of Architecture as Code to uncover interface dependencies, with support for JSON Path-like syntax.
+- Generation of Architecture as Code in C# or YAML from .NET source code or from Excel/CSV Architecture Catalogue.
+- Generation of detailed C4 and Sequence diagrams of various scopes (e.g. all Software Systems, Software System, Container, Interface(s), Business Process etc.) and at different levels of details (e.g. Context, Container and Component).
+- Advanced querying of Architecture as Code to uncover Interface dependencies, with support for JSON Path-like syntax.
 - Custom diagram generation based on query results.
 - Business Process description through Activities and Interface utilization.
-
-## Main Features
-
-* **Architecture as Code Generation:** From .NET source code and Excel/CSV repositories.
-* **Diagram Generation:** Produce detailed C4 and Sequence diagrams at multiple granularity levels.
-  * Levels of details: Context, Container and Component
-  * Scopes: all Software Systems, per Software System, per Software System Interface, par Container, per Container Interface, per Component and per Component Interface
-- **Querying Capability:** Investigate dependencies between interfaces using a JSON Path-like syntax.
-- **Custom Diagrams:** Generate tailored diagrams based on specific query results.
-- **Business Process Description:** Define processes through Activities and their interaction with Interfaces.
 
 ## System Requirements
 
