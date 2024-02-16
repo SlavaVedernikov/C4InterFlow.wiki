@@ -294,6 +294,10 @@ dotnet:
 ## Visualisation
 
 ### Diagram Level of Details
+C4InterFlow is aligned with C4 Model in terms of diagrams Level of Details, which are Context (Level 1), Container (Level 2) and Component (Level 3). C4InterFlow does not yet support Class (Level 4) Level of Details.
+
+![C4 Model - Levels](https://c4model.com/img/c4-overview.png)
+_Image source: [www.c4model.com](https://c4model.com/)_
 
 ### Diagram Scope
 
