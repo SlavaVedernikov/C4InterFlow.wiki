@@ -326,14 +326,14 @@ The table below summarises diagram **Types** supported for different **Scopes** 
 
 | Scope / Level of Details | Context | Container | Component |
 |--------------------------|---------|-----------|-----------|
-| Software Systems         | C4 Static<br>C4 | C4 Static<br>C4 | |
-| Software System          | C4 Static<br>C4 | C4 Static<br>C4 | C4 Static<br>C4 |
-| Software System Interface| C4 Static<br>C4<br>Sequence | | |
-| Container                | | C4 Static<br>C4 | C4 Static<br>C4 |
-| Container Interface      | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence | |
-| Component                | | | C4 Static<br>C4 |
-| Component Interface      | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence |
-| Business Process         | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence |
+| **Software Systems**         | C4 Static<br>C4 | C4 Static<br>C4 | |
+| **Software System**          | C4 Static<br>C4 | C4 Static<br>C4 | C4 Static<br>C4 |
+| **Software System Interface** | C4 Static<br>C4<br>Sequence | | |
+| **Container**                | | C4 Static<br>C4 | C4 Static<br>C4 |
+| **Container Interface**      | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence | |
+| **Component**               | | | C4 Static<br>C4 |
+| **Component Interface**      | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence |
+| **Business Process**         | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence |
 
 ## Querying Architecture as Code
 Both **C#** and **YAML** AaC can be queried using **JSON Path**-like syntax. Below are just some Use Cases and Examples of how AaC can be queried:
