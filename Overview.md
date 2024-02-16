@@ -294,7 +294,7 @@ dotnet:
 ## Visualisation
 
 ### Diagram Level of Details
-C4InterFlow is aligned with C4 Model in terms of diagrams' Level of Details, which are Context (Level 1), Container (Level 2) and Component (Level 3). C4InterFlow does not yet support Class (Level 4) Level of Details.
+C4InterFlow is aligned with C4 Model in terms of diagrams' **Level of Details**, which are **Context** (Level 1), **Container** (Level 2) and **Component** (Level 3). C4InterFlow does not yet support Class (Level 4) Level of Details.
 
 ![C4 Model - Levels](https://c4model.com/img/c4-overview.png)
 _Image source: [www.c4model.com](https://c4model.com/)_
@@ -311,14 +311,27 @@ C4InterFlow can draw diagrams which include various number of Interfaces, coveri
 - **Business Process** - all Interfaces used in the Flows of all Activities of a Business Process
 
 ### Diagram Type
-C4InterFlow can generate the following diagrams Types:
-- **C4** - a C4 Model Diagram of a specific Scope and at a specific Level Of Details (all Scopes and all Levels of Details are supported), where each "line" has one or many labels that correspond to the labels of one or many Interfaces of a destination (to) Structure used by the source (from) Structure  
+C4InterFlow can generate the following diagrams **Types**:
 - **C4 Static** - a C4 Model Diagram of a specific Scope and at a specific Level Of Details (all Scopes and all Levels of Details are supported), where each "line" has "Uses" label indicating a dependency of a source (from) Structure on a destination (to) Structure
+- **C4** - a C4 Model Diagram of a specific Scope and at a specific Level Of Details (all Scopes and all Levels of Details are supported), where each "line" has one or many labels that correspond to the labels of one or many Interfaces of a destination (to) Structure used by the source (from) Structure  
 - **Sequence** - a Plant UML Sequence diagram that can be generated for the following Scopes:
   - Software System Interface
   - Container Interface
   - Component Interface
   - Business Process
+
+The table below summarises diagram **Types** supported for different **Scopes** and **Level of Details**
+
+| Scope / Level of Details | Context | Container | Component |
+|--------------------------|---------|-----------|-----------|
+| Software Systems         | C4 Static<br>C4 | C4 Static<br>C4 | |
+| Software System          | C4 Static<br>C4 | C4 Static<br>C4 | C4 Static<br>C4 |
+| Software System Interface| C4 Static<br>C4<br>Sequence | | |
+| Container                | | C4 Static<br>C4 | C4 Static<br>C4 |
+| Container Interface      | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence | |
+| Component                | | | C4 Static<br>C4 |
+| Component Interface      | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence |
+| Business Process         | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence | C4 Static<br>C4<br>Sequence |
 
 ## Querying Architecture
 
