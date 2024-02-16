@@ -294,14 +294,31 @@ dotnet:
 ## Visualisation
 
 ### Diagram Level of Details
-C4InterFlow is aligned with C4 Model in terms of diagrams Level of Details, which are Context (Level 1), Container (Level 2) and Component (Level 3). C4InterFlow does not yet support Class (Level 4) Level of Details.
+C4InterFlow is aligned with C4 Model in terms of diagrams' Level of Details, which are Context (Level 1), Container (Level 2) and Component (Level 3). C4InterFlow does not yet support Class (Level 4) Level of Details.
 
 ![C4 Model - Levels](https://c4model.com/img/c4-overview.png)
 _Image source: [www.c4model.com](https://c4model.com/)_
 
 ### Diagram Scope
+C4InterFlow can draw diagrams which include various number of Interfaces, covering different sub-sets of Application Architecture landscape. The size of such sub-set can be expressed with the concept of **Scope**. At the moment the following Scopes are supported:
+- **Software Systems** - all Interfaces of all Software Systems and their Containers and Components
+- **Software System** - all Interfaces of a Software System
+- **Software System Interface** - a single Software System Interface
+- **Container** - all Interfaces of a Container 
+- **Container** Interface - a single Container  Interface
+- **Component** - all Interfaces of a Component 
+- **Component Interface** - a single Component Interface
+- **Business Process** - all Interfaces used in the Flows of all Activities of a Business Process
 
 ### Diagram Type
+C4InterFlow can generate the following diagrams Types:
+- **C4** - a C4 Model Diagram of a specific Scope and at a specific Level Of Details (all Scopes and all Levels of Details are supported), where each "line" has one or many labels that correspond to the labels of one or many Interfaces of a destination (to) Structure used by the source (from) Structure  
+- **C4 Static** - a C4 Model Diagram of a specific Scope and at a specific Level Of Details (all Scopes and all Levels of Details are supported), where each "line" has "Uses" label indicating a dependency of a source (from) Structure on a destination (to) Structure
+- **Sequence** - a Plant UML Sequence diagram that can be generated for the following Scopes:
+  - Software System Interface
+  - Container Interface
+  - Component Interface
+  - Business Process
 
 ## Querying Architecture
 
