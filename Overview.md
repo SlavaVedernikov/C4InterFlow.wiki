@@ -1,9 +1,8 @@
-# Overview
-
-## What is C4InterFlow?
+# What is C4InterFlow?
 
 **C4InterFlow** is a comprehensive **Application Architecture** focused **toolchain** designed for anyone in an organisation, who wants to either **contribute** to (or just **explore**) the **Application Architecture documentation**. For example Software Engineers and Architects can contribute by populating an **Architecture Catalogue** and by writing (or generating) **Architecture as Code** (AaC). Product Owners, QA and any other team members, on the other hand, may want to explore the Application Architecture by **browsing** various **automatically generated diagrams** (e.g. C4, Sequence etc.) as well as by **querying** Application Architecture (e.g. to find dependencies). Product Owners can also contribute by adding Business Processes to the **Architecture Catalogue** or by writing **Business Processes as Code**.
 
+## Capabilities
 C4InterFlow offers versatile capabilities including:
 - Manual creation of **Architecture as Code** in **C#** or **YAML**.
 - Automatic **Generation** of **Architecture as Code** in C# or YAML from **.NET (C#) source code** or from **Excel/CSV Architecture Catalogue**.
@@ -19,11 +18,34 @@ C4InterFlow offers versatile capabilities including:
     - Automatic **Generation** of **Business Process as Code** in C# or YAML from **Excel/CSV Architecture Catalogue**.
 - **Command Line Interface** (CLI) used for automating AaC generation, AaC querying and diagrams generation
 
+### Capabilities map
+
 ![C4InterFlow - Overview](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/C4InterFlow%20-%20overview.gif)
 
 ## Concepts
 
-### Architecture
+### Structural concepts
+
+#### Person, Software System, Container and Component
+
+These concepts are borrowed from [C4 Model](https://c4model.com/) created by Simon Brown.
+![C4 Model - Abstractions](https://c4model.com/img/abstractions.png)
+
+#### Interface and Flow 
+C4**InterFlow** introduces two new concepts: **Interface** and **Flow**. Multiple Interfaces can be added to Software Systems, Containers or Components. **Interfaces express capabilities** exposed by structures. Interfaces exposed by a given structure can be used by other structures. In fact the only way to form **Relationships** between structures in C4InterFlow is for one structure to **Use** the other structure's Interface. Interface may have one or many **Flows** that express a high-level behaviour of an Interface, including how and when it **Uses** other Interfaces.
+
+### Architecture as Code (AaC) Domain Specific Language (DSL)
+
+### Visualisation
+
+#### Diagram Level of Details
+
+#### Diagram Scope
+
+#### Diagram Type
+
+### Querying Architecture
+
 ## System Requirements
 
 - Java PlantUML .jar (embedded within the project).
