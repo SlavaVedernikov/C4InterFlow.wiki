@@ -19,6 +19,8 @@ C4InterFlow offers versatile capabilities including:
     - Automatic **Generation** of **Business Process as Code** in C# or YAML from **Excel/CSV Architecture Catalogue**.
 - **Command Line Interface** (CLI) used for automating AaC generation, AaC querying and diagrams generation
 
+![C4InterFlow - Overview](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/C4InterFlow%20-%20overview.gif)
+
 ## Concepts
 
 ### Architecture
