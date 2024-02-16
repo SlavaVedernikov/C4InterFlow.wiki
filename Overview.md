@@ -9,12 +9,15 @@ C4InterFlow offers versatile capabilities including:
 - Automatic **Generation** of **Architecture as Code** in C# or YAML from **.NET (C#) source code** or from **Excel/CSV Architecture Catalogue**.
   - **NOTE**: Automatic generation of **Architecture as Code** is also possible from the source code in **other languages** as well as from **Infrastructure as Code** (IaC) 
 - Generation of **C4 Model** and **Sequence** diagrams of various **scopes** (e.g. all Software Systems, Software System, Container, Interface(s), Business Process etc.) and at different **levels of details** (e.g. Context, Container and Component).
+  - Diagrams can be generated in a variety of **formats** including **Plant UML** (.puml), **SVG**, **PNG** and **Markdown** (.md files with embedded PNG diagrams)
+  - With a bit of additional custom automation, these diagrams can be published to other up-stream sites e.g. **GitHub Pages**, **Confluence** etc.
 - Advanced **querying** of **Architecture as Code** to uncover Interface dependencies or other AaC analysis, with support for **JSON Path-like** syntax.
 - Custom **diagram generation** based on **query results**.
 - **Business Process** description through Activities and Interface utilization.
   - Manual writing of **Business Process as Code** in **C#** or **YAML**.
   - Adding and Editing Business Processes via the **Excel/CSV Architecture Catalogue**
     - Automatic **Generation** of **Business Process as Code** in C# or YAML from **Excel/CSV Architecture Catalogue**.
+- **Command Line Interface** (CLI) used for automating AaC generation, AaC querying and diagrams generation
 
 ## Concepts
 
