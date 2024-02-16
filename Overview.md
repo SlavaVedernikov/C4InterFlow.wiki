@@ -1,4 +1,4 @@
-![C4 InterFlow - Logo](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/Logo%20-%20with%20text%20360x360.png)
+![C4 InterFlow - Logo](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/Logo%20-%20with%20text%20180x180.png)
 
 # What is C4InterFlow?
 
