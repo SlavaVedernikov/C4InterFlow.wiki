@@ -1,21 +1,21 @@
 # What is C4InterFlow?
 
-**C4InterFlow** is a comprehensive **Application Architecture** focused **toolchain** designed for anyone in an organisation, who wants to either **contribute** to (or just **explore**) the **Application Architecture documentation**. For example Software Engineers and Architects can contribute by populating an **Architecture Catalogue** and by writing (or generating) **Architecture as Code** (AaC). Product Owners, QA and any other team members, on the other hand, may want to explore the Application Architecture by **browsing** various **automatically generated diagrams** (e.g. C4, Sequence etc.) as well as by **querying** Application Architecture (e.g. to find dependencies). Product Owners can also contribute by adding Business Processes to the **Architecture Catalogue** or by writing **Business Processes as Code**.
+**C4InterFlow** is a comprehensive **Application Architecture** focused **toolchain** designed for anyone in an organisation, who wants to either **contribute** to (or just to **explore**) the Application Architecture **documentation**. For example, Software Engineers and Architects can contribute by populating an **Architecture Catalogue** and by writing (or generating) **Architecture as Code** (AaC). Product Owners, QA and any other team members, on the other hand, may want to explore the Application Architecture by **browsing** various **automatically generated diagrams** (e.g. C4, Sequence etc.) as well as by **querying** Application Architecture (e.g. to find dependencies). Architects and Product Owners can also contribute by adding Business Processes to the **Architecture Catalogue** or by writing **Business Processes as Code**.
 
 # Capabilities
 C4InterFlow offers versatile capabilities including:
-- Manual creation of **Architecture as Code** in **C#** or **YAML**.
-- Automatic generation of Architecture as Code in C# or YAML from **.NET (C#) source code** or from **Excel/CSV Architecture Catalogue**.
+- Manual creation of **Architecture as Code** in **C#** or **YAML**
+- Automatic generation of Architecture as Code in C# or YAML from **.NET (C#) source code** or from **Excel/CSV Architecture Catalogue**
   - **NOTE**: Automatic generation of Architecture as Code is also possible from the source code in **other languages** as well as from **Infrastructure as Code** (IaC) 
-- Generation of **C4 Model** and **Sequence** diagrams of various **scopes** (e.g. all Software Systems, Software System, Container, Interface(s), Business Process etc.) and at different **levels of details** (e.g. Context, Container and Component).
+- Generation of **C4 Model** and **Sequence** diagrams of various **scopes** (e.g. all Software Systems, Software System, Container, Interface(s), Business Process etc.) and at different **levels of details** (e.g. Context, Container and Component)
   - Diagrams can be generated in a variety of **formats** including **Plant UML** (.puml), **SVG**, **PNG** and **Markdown** (.md files with embedded PNG diagrams)
-  - With a bit of additional custom automation, these diagrams can be published to other up-stream sites e.g. **GitHub Pages**, **Confluence** etc.
-- Advanced **querying** of Architecture as Code to uncover Interface dependencies or other AaC analysis, with support for **JSON Path-like** syntax.
-- **Custom** diagram generation based on **query results**.
-- **Business Process** description through **Activities** and **Interfaces** utilisation.
-  - Manual writing of **Business Process as Code** in **C#** or **YAML**.
-  - Adding and Editing Business Processes via the **Excel/CSV Architecture Catalogue**
-    - **Automatic generation** of **Business Process as Code** in C# or YAML from **Excel/CSV Architecture Catalogue**.
+  - With a bit of additional custom automation, these diagrams can be published to other platforms e.g. **GitHub Pages**, **Confluence** etc.
+- Advanced **querying** of Architecture as Code, with support for **JSON Path-like** syntax, to uncover dependencies or to perform any other AaC analysis
+  - **Custom** diagram generation based on **query results**
+- **Business Process** description through **Activities** and **Interfaces** utilisation
+  - Manual writing of **Business Process as Code** in **C#** or **YAML**
+  - Adding and editing Business Processes via the **Excel/CSV Architecture Catalogue**
+    - **Automatic generation** of **Business Process as Code** in C# or YAML from **Excel/CSV Architecture Catalogue**
 - **Command Line Interface** (CLI) used for automating AaC **generation**, AaC **querying** and **diagrams generation**
 
 ## Capabilities map
@@ -35,15 +35,15 @@ These concepts are borrowed from [C4 Model](https://c4model.com/) created by Sim
 _Image source: [www.c4model.com](https://c4model.com/)_
 
 ### Interface and Flow 
-C4**InterFlow** introduces two new concepts: **Interface** and **Flow**. Multiple Interfaces can be added to Software Systems, Containers or Components. **Interfaces express capabilities** exposed by structures. Interfaces exposed by a given structure can be used by other structures. In fact the only way to form **Relationships** between structures in C4InterFlow is for one structure to **Use** the other structure's Interface. Interface may have one or many **Flows** that express a high-level behaviour of an Interface, including how and when it **Uses** other Interfaces.
+C4InterFlow introduces two new concepts: **Interface** and **Flow**. Multiple Interfaces can be added to Software Systems, Containers or Components. **Interfaces express capabilities** exposed by these structures. Interfaces exposed by a given structure can be used by other structures. In fact, the only way to form **Relationships** between structures in C4InterFlow, is for one structure to **Use** the other structure's Interface. Interface may have one or many **Flows** that express its behaviour, including how and when it **Uses** other Interfaces. Flows can be nested.
 
 ### Business Process, Activity and Actor
-In C4InterFlow a Business Process can be constructed with one or more Activities that are performed by Actors. Each Activity has to have a Flow, which uses at least one Interface to be complete.
+In C4InterFlow a Business Process can be constructed with one or more Activities that are performed by Actors. Each Activity has to have a Flow, which has to use at least one Interface to be complete.
 
 ## Architecture as Code (AaC) Domain Specific Language (DSL)
-Each structure can be expressed using C4InterFlow Architecture as Code DSL either in C# or in YAML. A single AaC file can have as little as one structure in it, or it can have all structures for the entire Namespace in it. In theory, you can even have all Namespaces and all of their structures stored in a single AaC file.
+Each structure can be expressed using C4InterFlow Architecture as Code **DSL** either in **C#** or in **YAML**. A single AaC file can have as little as one structure in it, or it can have all structures for the entire Namespace in it. In theory, you can even have all Namespaces and all of their structures stored in a single AaC file.
 
-Below are some examples of AaC
+Below are some examples of AaC in C# and YAML
 
 ### Software System
 
