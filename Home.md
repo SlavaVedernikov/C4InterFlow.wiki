@@ -399,9 +399,12 @@ This will select all Interfaces of Software Systems in <code>dotnet.eShop.Archit
 
 # Getting Started
 
-- Utilize the provided CLI capabilities within any C# Command Line App.
 - Choose a strategy for Architecture as Code generation.
-- Utilize CLI commands and options to generate or manually write Architecture as Code and to start drawing diagrams.
+- Get your teams to own their Architecture by expressing it in **YAML** or **C#** code
+  - Use automation to bring AaC from multiple Repos into a centralised Architecture Repo and use it to generate diagrams for the whole Enterprise.
+- Utilize a set of [CLI capabilities](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) via C4InterFlow CLI App
+- Expose CLI capabilities via your own C# Console Application.
+  - It's a good way of extending it with custom commands.
 
 # Support
 
