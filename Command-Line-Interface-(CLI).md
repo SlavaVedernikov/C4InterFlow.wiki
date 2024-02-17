@@ -71,11 +71,11 @@ C4InterFlow draw-diagrams [options]
 
 #### Interfaces
 
-```-i```, ```--interfaces```: The aliases of the interfaces for which to draw the Diagram(s). **Multiple values** are allowed.
+```-i```, ```--interfaces```: The aliases of the interfaces to be used as input for a Command. **Multiple values** are allowed.
 
 #### Interfaces input file
 
-```-iif```, ```--interfaces-input-file``` The file where the aliases of the interfaces for which to draw the Diagram(s) can be found.
+```-iif```, ```--interfaces-input-file``` The file where the aliases of the Interfaces, which are intended to be used as input for a Command, can be loaded from.
 
 #### Business processes
 
@@ -155,3 +155,48 @@ This command will generate diagrams of all **Types**, all **Scopes** and all **L
 C4InterFlow draw-diagrams --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.*.Components.*.Interfaces.* dotnet.eShop.Architecture.SoftwareSystems.CatalogApi.Containers.*.Components.*.Interfaces.* --types sequence --formats svg
 ```
 This command will generate **Plant UML - Sequence** diagrams of **Component interface** Scope and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of  **BasketApi** and **CatalogApi** Software Systems in ```dotnet.eShop.Architecture``` **Namespace**. It will use **YAML** AaC (```aac-reader-strategy```) that is saved in ```.yaml``` files located in  **dotnet.eShop.Architecture\Yaml** directory (```aac-input-paths```) 
+
+## Querying Architecture as Code (AaC)
+
+Use ```query-use-flows``` command to finds all interface(s) that Use given interface(s) in their Flows.
+ 
+### Usage  
+```bat
+C4InterFlow query-use-flows [options]
+```
+
+### Options
+
+#### Interfaces
+
+```-i```, ```--interfaces```: The aliases of the interfaces to be used as input for a Command. **Multiple values** are allowed.
+
+#### Recursive
+
+```-r```, ```--recursive```: Indicates if the Query should be executed recursively. **Default**: ```False```.
+  
+- **Non-recursive** Query will return only the immediate (first) instance of a given Interface being Used in a Flow by another Interface.
+- **Recursive** Query will follow the whole Use Flow tree and will return only the top-most Interface from it.
+
+#### Query Output File
+
+```-qof```, ```--query-output-file```: The name of the file where the Query results should be saved.  
+  
+**NOTE**: If a value for this option is not provided, CLI will output Query results to Console.
+
+#### Append
+
+```-a```, ```--append```: Append Query results to an output file. **Default**: ```False```.
+
+#### AaC Input Paths
+
+```-aac-inp```, ```--aac-input-paths```: The path to the Architecture As Code input (**Required**).
+
+#### AaC Reader Strategy
+
+```-aac-rs```, ```--aac-reader-strategy```: The full Type name of the Architecture As Code Reader Strategy to use (**Required**).
+
+#### Include Self
+
+```-incls```, ```--include-self```: Is Interface queried by included in the query result. **Default**: ```False```.
+
