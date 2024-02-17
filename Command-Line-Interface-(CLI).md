@@ -176,7 +176,7 @@ C4InterFlow query-use-flows [options]
 ```-r```, ```--recursive```: Indicates if the Query should be executed recursively. **Default**: ```False```.
   
 - **Non-recursive** Query will return only the immediate (first) instance of a given Interface being Used in a Flow by another Interface.
-- **Recursive** Query will follow the whole Use Flow tree and will return only the top-most Interface from it.
+- **Recursive** Query will follow the whole Use Flow tree upwards, and will return only the top-most Interface from it.
 
 #### Query Output File
 
@@ -200,3 +200,106 @@ C4InterFlow query-use-flows [options]
 
 ```-incls```, ```--include-self```: Is Interface queried by included in the query result. **Default**: ```False```.
 
+### Usage Examples
+
+**Give** the Interface ```dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.UpdateBasket``` with the following AaC definition
+
+```yaml
+dotnet:
+  eShop:
+    Architecture:
+      SoftwareSystems:
+        BasketApi:
+          Containers:
+            Grpc:
+              Components:
+                BasketService:
+                  Interfaces:
+                    UpdateBasket:
+                      Label: Update Basket
+                      IsPrivate: false
+                      Flow:
+                        Flows:
+                        - Type: If
+                          Expression: string.IsNullOrEmpty(userId)
+                          Flows:
+                          - Type: Use
+                            Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.ThrowNotAuthenticated
+                        - Type: Use
+                          Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasket
+                        - Type: Use
+                          Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
+                        - Type: If
+                          Expression: response is null
+                          Flows:
+                          - Type: Use
+                            Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.ThrowBasketDoesNotExist
+                        - Type: Use
+                          Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse
+```
+
+**And** the Interface ```dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync``` with the following AaC definition
+```yaml
+dotnet:
+  eShop:
+    Architecture:
+      SoftwareSystems:
+        BasketApi:
+          Containers:
+            Data:
+              Components:
+                RedisBasketRepository:
+                  Interfaces:
+                    UpdateBasketAsync:
+                      Label: Update Basket Async
+                      IsPrivate: false
+                      Flow:
+                        Flows:
+                        - Type: Use
+                          Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
+                        - Type: Use
+                          Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketKey
+                        - Type: Use
+                          Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync
+```
+
+#### Example 1
+
+**When** the following command is executed
+
+```bat
+C4InterFlow query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
+```
+
+**Then** the following result will be returned
+```
+dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
+```
+
+#### Example 2
+
+**When** the following command is executed
+
+```bat
+C4InterFlow query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync --include-self
+```
+
+**Then** the following result will be returned
+```
+dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
+dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
+```
+
+#### Example 3
+
+**When** the following command is executed
+
+```bat
+C4InterFlow query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync --include-self --recursive
+```
+
+**Then** the following result will be returned
+```
+dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.UpdateBasket
+dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
+```
