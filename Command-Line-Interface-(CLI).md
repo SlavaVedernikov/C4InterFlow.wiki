@@ -2,7 +2,9 @@
 
 All command support ```-?```, ```-h```, ```--help``` option that shows help and usage information.
 
-## Draws diagrams
+## Drawing diagrams
+
+Use ```draw-diagrams``` command to draw diagrams of different **Types**, **Scopes** and **Level of Details** using AaC in either **C#** or **YAML**.
 
 ### Usage  
 ```bat
