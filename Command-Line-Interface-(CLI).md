@@ -2,6 +2,54 @@
 
 All command support ```-?```, ```-h```, ```--help``` option that shows help and usage information.
 
+## Generating Architecture as Code (AaC)
+
+Use ```execute-aac-strategy``` command to generate AaC in either **C#** or **YAML**. AaC can be generated either from **C#** source code or from **CSV Architecture Catalogue** making the following four scenarios possible:
+
+1. Generating **C#** AaC from **C#** source code
+2. Generating **C#** AaC from **CSV Architecture Catalogue**
+3. Generating **YAML** AaC from **C#** source code
+4. Generating **YAML** AaC from **CSV Architecture Catalogue**
+
+**NOTE**: More scenarios may be supported in the future.
+ 
+### Usage  
+```bat
+C4InterFlow execute-aac-strategy [options]
+```
+
+### Options
+
+#### AaC Root Namespace
+
+```-aac-rn```, ```--aac-root-namespace```: Architecture As Code root Namespace. (**Required**).
+
+#### AaC Output Path
+
+```-aac-outp```, ```--aac-output-path```: The path to the Architecture As Code output (**Required**).
+
+#### AaC Writer Strategy
+
+```-aac-ws```, ```--aac-writer-strategy```: The full Type name of the Architecture As Code Writer Strategy to execute (**Required**).
+
+#### AaC Strategy Parameters
+
+```-aac-params```, ```--aac-params```: The key/value pairs of additional AaC Strategy parameters.
+  
+**NOTE**: AaC Strategy parameters are spesific for each Strategy e.g. any AaC generators that ultimately extend ```C4InterFlow.Automation.CSharpToAnyAaCStrategy``` would require ```software-system-source-path``` and ```software-system-name``` parameters.
+
+### Usage Examples
+
+#### Example 1
+```bat
+C4InterFlow execute-aac-strategy --aac-root-namespace dotnet.eShop.Architecture --aac-output-path dotnet.eShop.Architecture\dotnet.eShop.Architecture.csproj --aac-writer-strategy "dotnet.eShop.Architecture.Cli.CSharpToCSharpBasketApiAaCGenerator, dotnet.eShop.Architecture.Cli" --aac-params software-system-source-path="C:\Repos\eShop-main\src\Basket.API\Basket.API.csproj" --aac-params software-system-name="BasketApi"
+```
+
+#### Example 2
+```bat
+C4InterFlow execute-aac-strategy --aac-root-namespace dotnet.eShop.Architecture --aac-output-path dotnet.eShop.Architecture\dotnet.eShop.Architecture\Yaml --aac-writer-strategy "dotnet.eShop.Architecture.Cli.CSharpToYamlCatalogApiAaCGenerator, dotnet.eShop.Architecture.Cli" --aac-params software-system-source-path="C:\Repos\eShop-main\src\Catalog.API\Catalog.API.csproj" --aac-params software-system-name="CatalogApi"
+```
+
 ## Drawing diagrams
 
 Use ```draw-diagrams``` command to draw diagrams of different **Types**, **Scopes** and **Level of Details** using AaC in either **C#** or **YAML**.
@@ -98,12 +146,12 @@ Possible values:
 ### Usage Examples
 #### Example 1
 ```bat
-C4InterFlow draw-diagrams --aac-input-paths dotnet.eShop.Architecture.dll --aac-reader-strategy "C4InterFlow.Automation.Readers.CSharpArchitectureAsCodeReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.*.Containers.*.Components.*.Interfaces.*
+C4InterFlow draw-diagrams --aac-input-paths dotnet.eShop.Architecture.dll --aac-reader-strategy "C4InterFlow.Automation.Readers.CSharpAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.*.Containers.*.Components.*.Interfaces.*
 ```
 This command will generate diagrams of all **Types**, all **Scopes** and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of all **Software Systems** in ```dotnet.eShop.Architecture``` **Namespace**. It will use **C#** AaC (```aac-reader-strategy```) that is compiled as **dotnet.eShop.Architecture.dll** (```aac-input-paths```) 
 
 #### Example 2
 ```bat
-C4InterFlow draw-diagrams --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlArchitectureAsCodeReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.*.Components.*.Interfaces.* dotnet.eShop.Architecture.SoftwareSystems.CatalogApi.Containers.*.Components.*.Interfaces.* --types sequence --formats svg
+C4InterFlow draw-diagrams --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.*.Components.*.Interfaces.* dotnet.eShop.Architecture.SoftwareSystems.CatalogApi.Containers.*.Components.*.Interfaces.* --types sequence --formats svg
 ```
 This command will generate **Plant UML - Sequence** diagrams of **Component interface** Scope and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of  **BasketApi** and **CatalogApi** Software Systems in ```dotnet.eShop.Architecture``` **Namespace**. It will use **YAML** AaC (```aac-reader-strategy```) that is saved in ```.yaml``` files located in  **dotnet.eShop.Architecture\Yaml** directory (```aac-input-paths```) 
