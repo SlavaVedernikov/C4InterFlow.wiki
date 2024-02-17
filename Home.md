@@ -2,7 +2,16 @@
 
 # What is C4InterFlow?
 
-**C4InterFlow** is a comprehensive **Application Architecture** focused **toolchain** designed for anyone in an organisation, who wants to either **contribute** to (or just to **explore**) the Application Architecture **documentation**. For example, Software Engineers and Architects can contribute by populating an **Architecture Catalogue** and by writing (or generating) **Architecture as Code** (AaC). Product Owners, QA and any other team members, on the other hand, may want to explore the Application Architecture by **browsing** various **automatically generated diagrams** (e.g. C4, Sequence etc.) as well as by **querying** Application Architecture (e.g. to find dependencies). Architects and Product Owners can also contribute by adding Business Processes to the **Architecture Catalogue** or by writing **Business Processes as Code**.
+**C4InterFlow** is a comprehensive **Application Architecture** focused **toolchain** designed for anyone in an organisation, who wants to either **contribute** to (or just to **explore**) the Application Architecture **documentation**.  
+
+## Example use cases
+**Software Engineers** and **Architects** contribute by populating an **Architecture Catalogue** and by generating (or writing manually) **Architecture as Code** (AaC).  
+
+**Product Owners**, **QA** and any other team members, on the other hand, explore the Application Architecture by **browsing** various **automatically generated diagrams** (e.g. C4, Sequence etc.) as well as by **querying** Application Architecture (e.g. to find dependencies).  
+
+**Architects** and **Product Owners** contribute by adding Business Processes to the **Architecture Catalogue** or by writing **Business Processes as Code** manually.
+
+**Operations** team members explore the Business Processes by **browsing** various **automatically generated diagrams** 
 
 # Capabilities
 C4InterFlow offers versatile capabilities including:
