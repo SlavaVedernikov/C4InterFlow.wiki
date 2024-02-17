@@ -343,7 +343,7 @@ The table below summarises diagram **Types** supported for different **Scopes** 
 Both **C#** and **YAML** AaC can be queried using **JSON Path**-like syntax. Below are just some Use Cases and Examples of how AaC can be queried:
 ### Generating diagrams
 
-When using C4InterFlow CLI to generate the diagrams you need to provide a list of Interfaces, which you'd like to be examined for a given Draw Diagrams command execution. You can list all interfaces by their full paths, but that can result in a lengthy command. You can use a '*' wildcard to indicate that you want to discover all Interfaces at specific location in AaC. Consider the following examples of query expressions:
+When using C4InterFlow CLI to generate the diagrams you need to provide a list of Interfaces, which you'd like to be examined for a given Draw Diagrams command execution. You can list all interfaces by their full paths, but that can result in a lengthy command. You can use a ```*``` wildcard to indicate that you want to discover all Interfaces at specific location in AaC. Consider the following examples of query expressions:
 
 #### Example 1
 <pre><code>dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.*</code></pre>
