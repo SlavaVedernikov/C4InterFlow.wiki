@@ -11,7 +11,7 @@ Use ```execute-aac-strategy``` command to generate AaC in either **C#** or **YAM
 3. Generating **YAML** AaC from **C#** source code
 4. Generating **YAML** AaC from **CSV Architecture Catalogue**
 
-**NOTE**: More scenarios may be supported in the future.
+**NOTE**: More scenarios may be supported out-of-the-box in the future. C4InterFlow is using Strategy pattern and Generic interfaces, which allow for custom implementations of any unsupported scenarios. 
  
 ### Usage  
 ```bat
