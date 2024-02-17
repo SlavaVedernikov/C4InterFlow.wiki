@@ -319,12 +319,20 @@ C4InterFlow can draw diagrams which include various number of Interfaces, coveri
 ### Diagram Type
 C4InterFlow can generate the following diagrams **Types**:
 - **C4 Static** - a C4 Model Diagram of a specific Scope and at a specific Level Of Details (all Scopes and all Levels of Details are supported), where each "line" has "Uses" label indicating a dependency of a source (from) Structure on a destination (to) Structure
-- **C4** - a C4 Model Diagram of a specific Scope and at a specific Level Of Details (all Scopes and all Levels of Details are supported), where each "line" has one or many labels that correspond to the labels of one or many Interfaces of a destination (to) Structure used by the source (from) Structure  
+
+![C4 InterFlow - Diagrams Type - C4 Static](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Component%20C4%20Static.png)
+
+- **C4** - a C4 Model Diagram of a specific Scope and at a specific Level Of Details (all Scopes and all Levels of Details are supported), where each "line" has one or many labels that correspond to the labels of one or many Interfaces of a destination (to) Structure used by the source (from) Structure 
+
+![C4 InterFlow - Diagrams Type - C4](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Component%20C4.png)
+ 
 - **Sequence** - a Plant UML Sequence diagram that can be generated for the following Scopes:
   - Software System Interface
   - Container Interface
   - Component Interface
   - Business Process
+
+![C4 InterFlow - Diagrams Type - Sequence](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Interfaces/Update%20Basket/Component%20Sequence.png)
 
 The table below summarises diagram **Types** supported for different **Scopes** and **Level of Details**
 
