@@ -26,7 +26,7 @@ C4InterFlow draw-diagrams [options]
 
 #### Scopes
 
-```-s```, ```--scopes```: Scopes of Diagram(s) to draw. **Multiple values** are allowed. **Defailt**: ```*``` (all Scopes).  
+```-s```, ```--scopes```: Scopes of Diagram(s) to draw. **Multiple values** are allowed. **Default**: ```*``` (all Scopes).  
   
 Possible values:  
 ```business-process```  
@@ -40,7 +40,7 @@ Possible values:
 
 #### Types
 
-```-t```, ```--types```: Types of Diagram(s) to draw. **Multiple values** are allowed. **Defailt**: ```*``` (all Types) 
+```-t```, ```--types```: Types of Diagram(s) to draw. **Multiple values** are allowed. **Default**: ```*``` (all Types) 
    
 Possible values:  
 ```c4```  
@@ -49,16 +49,16 @@ Possible values:
 
 #### Levels of Details
 
-```-l```, ```--levels-of-details```: Levels of Details of the Diagram(s). **Multiple values** are allowed. **Defailt**: ```*``` (all Levels of Details)  
+```-l```, ```--levels-of-details```: Levels of Details of the Diagram(s). **Multiple values** are allowed. **Default**: ```*``` (all Levels of Details)  
   
 Possible values:  
 ```component```  
 ```container```  
 ```context```
 
-#### Show Iterface Input/Output
+#### Show Interface Input/Output
 
-```-siinout```, ```--show-interface-input-output```: Show Interface Input and Output. **Defailt**: ```False```  
+```-siinout```, ```--show-interface-input-output```: Show Interface Input and Output. **Default**: ```False```  
   
 **NOTE**: This option is used for ```component``` Level of Details only.
 
@@ -72,7 +72,7 @@ Possible values:
 
 #### Output Directory
 
-```-od```, ```--output-dir```: The output directory for the current command. **Defailt**: Current working directory 
+```-od```, ```--output-dir```: The output directory for the current command. **Default**: Current working directory 
 
 #### Output Sub-Directory
 
