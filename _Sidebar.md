@@ -1,6 +1,0 @@
-### 1. [Home](https://github.com/SlavaVedernikov/C4InterFlow/wiki)
-### 1.1.  [Command Line Interface (CLI)](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI))
-### 2. [Quick‐starts](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Quick%E2%80%90starts)
-### 3. [Samples](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Samples)
-### 4. [How‐to guides](https://github.com/SlavaVedernikov/C4InterFlow/wiki/How%E2%80%90to-guides)
-### 5. [Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)
