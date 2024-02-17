@@ -93,4 +93,8 @@ Possible values:
 ```svg```  
 ```md```
 
-
+### Usage Examples 
+```bat
+C4InterFlow draw-diagrams --aac-input-paths dotnet.eShop.Architecture.dll --aac-reader-strategy "C4InterFlow.Automation.Readers.CSharpArchitectureAsCodeReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.*.Containers.*.Components.*.Interfaces.*
+```
+This command will generate diagrams of all **Types**, all **Scopes** and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of all **Software Systems** in ```dotnet.eShop.Architecture``` **Namespace**. 
