@@ -28,6 +28,8 @@ C4InterFlow offers versatile capabilities including:
 
 ## Structural concepts
 
+### C4Interflow Metamodel
+
 ![C4 InterFlow - Metamodel](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/C4InterFlow%20-%20metamodel.png)
 
 ### Person, Software System, Container and Component
@@ -296,7 +298,9 @@ dotnet:
 ## Visualisation
 
 ### Diagram Level of Details
-C4InterFlow is aligned with C4 Model in terms of diagrams' **Level of Details**, which are **Context** (Level 1), **Container** (Level 2) and **Component** (Level 3). C4InterFlow does not yet support Class (Level 4) Level of Details.
+C4InterFlow is aligned with C4 Model in terms of diagrams' **Level of Details**, which are **Context** (Level 1), **Container** (Level 2) and **Component** (Level 3).  
+  
+**NOTE**: C4InterFlow does not yet support Class (Level 4) Level of Details.
 
 ![C4 Model - Levels](https://c4model.com/img/c4-overview.png)
 _Image source: [www.c4model.com](https://c4model.com/)_
