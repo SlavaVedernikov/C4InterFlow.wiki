@@ -1,5 +1,5 @@
 # Overview
-At the moment it is recommended to created a C# Console Application per Application Architecture project e.g. [dotnet.eShop.Architecture.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/dotnet.eShop.Architecture.Cli) created specifically for [E-Shop sample .NET application ](https://github.com/dotnet/eShop).  
+At the moment it is recommended to created a C# Console Application per Application Architecture project e.g. [dotnet.eShop.Architecture.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/dotnet.eShop.Architecture.Cli) was created specifically for [E-Shop sample .NET application ](https://github.com/dotnet/eShop).  
 
 The Console Application should reference `C4InterFlow.Automation` package.
 
