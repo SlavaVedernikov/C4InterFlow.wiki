@@ -15,19 +15,19 @@
 
 # Capabilities
 C4InterFlow offers versatile capabilities including:
-- Manual creation of **Architecture as Code** in **C#** or **YAML**
+- Manual creation of **Architecture as Code** in [C#](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Home/_edit#c) or [YAML](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Home/_edit#yaml)
 - Automatic generation of Architecture as Code in C# or YAML from **.NET (C#) source code** or from **Excel/CSV Architecture Catalogue**
   - **NOTE**: Automatic generation of Architecture as Code is also possible from the source code in **other languages** as well as from **Infrastructure as Code** (IaC) 
 - Generation of **C4 Model** and **Sequence** diagrams of various **scopes** (e.g. all Software Systems, Software System, Container, Interface(s), Business Process etc.) and at different **levels of details** (e.g. Context, Container and Component)
   - Diagrams can be generated in a variety of **formats** including **Plant UML** (.puml), **SVG**, **PNG** and **Markdown** (.md files with embedded PNG diagrams)
   - With a bit of additional custom automation, these diagrams can be published to other platforms e.g. **GitHub Pages**, **Confluence** etc.
-- Advanced **querying** of Architecture as Code, with support for **JSON Path-like** syntax, to uncover dependencies or to perform any other AaC analysis
+- Advanced [querying of Architecture as Code](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)#querying-architecture-as-code-aac), with support for [JSON Path](https://goessner.net/articles/JsonPath/)-like syntax, to uncover dependencies or to perform any other AaC analysis
   - **Custom** diagram generation based on **query results**
 - **Business Process** description through **Activities** and **Interfaces** utilisation
   - Manual writing of **Business Process as Code** in **C#** or **YAML**
   - Adding and editing Business Processes via the **Excel/CSV Architecture Catalogue**
     - **Automatic generation** of **Business Process as Code** in C# or YAML from **Excel/CSV Architecture Catalogue**
-- **Command Line Interface** (CLI) used for automating AaC **generation**, AaC **querying** and **diagrams generation**
+- [Command Line Interface (CLI)](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) used for automating AaC **generation**, AaC **querying** and **diagrams generation**
 
 ## Capabilities map
 
