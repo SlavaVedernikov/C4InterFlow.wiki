@@ -1,3 +1,29 @@
+# Overview
+At the moment it is recommended to created a C# Console Application per Application Architecture project e.g. [dotnet.eShop.Architecture.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/dotnet.eShop.Architecture.Cli) created specifically for [E-Shop sample .NET application ](https://github.com/dotnet/eShop).  
+
+The Console Application should reference `C4InterFlow.Automation` package.
+
+The `Program.cs` file should contain the following code to take advantage of all CLI Commands already implemented in [C4InterFlow.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/C4InterFlow/Cli) namespace.
+
+```C#
+using C4InterFlow.Cli.Root;
+using C4InterFlow.Cli.Commands;
+
+var root = RootCommandBuilder
+    .CreateDefaultBuilder(args)
+    .Configure(context =>
+    {
+        context.Add<DrawDiagramsCommand>();
+        context.Add<QueryUseFlowsCommand>();
+        context.Add<QueryByInputCommand>();
+        context.Add<ExecuteAaCStrategyCommand>();
+    });
+
+await root.Run();
+```
+
+All custom AaC Read/Write Strategies can also be implemented in this Console Application e.g. [CSharpToCSharpBasketApiAaCGenerator](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture.Cli/CSharpToCSharpBasketApiAaCGenerator.cs), [CSharpToYamlBasketApiAaCGenerator](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture.Cli/CSharpToYamlBasketApiAaCGenerator.cs) etc.
+
 # Commands
 
 All command support ```-?```, ```-h```, ```--help``` option that shows help and usage information.
@@ -15,7 +41,7 @@ Use ```execute-aac-strategy``` command to generate AaC in either **C#** or **YAM
  
 ### Usage  
 ```bat
-C4InterFlow.Cli execute-aac-strategy [options]
+dotnet.eShop.Architecture.Cli execute-aac-strategy [options]
 ```
 
 ### Options
@@ -42,12 +68,12 @@ C4InterFlow.Cli execute-aac-strategy [options]
 
 #### Example 1
 ```bat
-C4InterFlow.Cli execute-aac-strategy --aac-root-namespace dotnet.eShop.Architecture --aac-output-path dotnet.eShop.Architecture\dotnet.eShop.Architecture.csproj --aac-writer-strategy "dotnet.eShop.Architecture.Cli.CSharpToCSharpBasketApiAaCGenerator, dotnet.eShop.Architecture.Cli" --aac-params software-system-source-path="C:\Repos\eShop-main\src\Basket.API\Basket.API.csproj" --aac-params software-system-name="BasketApi"
+dotnet.eShop.Architecture.Cli execute-aac-strategy --aac-root-namespace dotnet.eShop.Architecture --aac-output-path dotnet.eShop.Architecture\dotnet.eShop.Architecture.csproj --aac-writer-strategy "dotnet.eShop.Architecture.Cli.CSharpToCSharpBasketApiAaCGenerator, dotnet.eShop.Architecture.Cli" --aac-params software-system-source-path="C:\Repos\eShop-main\src\Basket.API\Basket.API.csproj" --aac-params software-system-name="BasketApi"
 ```
 
 #### Example 2
 ```bat
-C4InterFlow.Cli execute-aac-strategy --aac-root-namespace dotnet.eShop.Architecture --aac-output-path dotnet.eShop.Architecture\dotnet.eShop.Architecture\Yaml --aac-writer-strategy "dotnet.eShop.Architecture.Cli.CSharpToYamlCatalogApiAaCGenerator, dotnet.eShop.Architecture.Cli" --aac-params software-system-source-path="C:\Repos\eShop-main\src\Catalog.API\Catalog.API.csproj" --aac-params software-system-name="CatalogApi"
+dotnet.eShop.Architecture.Cli execute-aac-strategy --aac-root-namespace dotnet.eShop.Architecture --aac-output-path dotnet.eShop.Architecture\dotnet.eShop.Architecture\Yaml --aac-writer-strategy "dotnet.eShop.Architecture.Cli.CSharpToYamlCatalogApiAaCGenerator, dotnet.eShop.Architecture.Cli" --aac-params software-system-source-path="C:\Repos\eShop-main\src\Catalog.API\Catalog.API.csproj" --aac-params software-system-name="CatalogApi"
 ```
 
 ## Drawing diagrams
@@ -56,7 +82,7 @@ Use ```draw-diagrams``` command to draw diagrams of different **Types**, **Scope
 
 ### Usage  
 ```bat
-C4InterFlow.Cli draw-diagrams [options]
+dotnet.eShop.Architecture.Cli draw-diagrams [options]
 ```
 
 ### Options
@@ -146,13 +172,13 @@ Possible values:
 ### Usage Examples
 #### Example 1
 ```bat
-C4InterFlow.Cli draw-diagrams --aac-input-paths dotnet.eShop.Architecture.dll --aac-reader-strategy "C4InterFlow.Automation.Readers.CSharpAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.*.Containers.*.Components.*.Interfaces.*
+dotnet.eShop.Architecture.Cli draw-diagrams --aac-input-paths dotnet.eShop.Architecture.dll --aac-reader-strategy "C4InterFlow.Automation.Readers.CSharpAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.*.Containers.*.Components.*.Interfaces.*
 ```
 This command will generate diagrams of all **Types**, all **Scopes** and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of all **Software Systems** in ```dotnet.eShop.Architecture``` **Namespace**. It will use **C#** AaC (```aac-reader-strategy```) that is compiled as **dotnet.eShop.Architecture.dll** (```aac-input-paths```) 
 
 #### Example 2
 ```bat
-C4InterFlow.Cli draw-diagrams --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.*.Components.*.Interfaces.* dotnet.eShop.Architecture.SoftwareSystems.CatalogApi.Containers.*.Components.*.Interfaces.* --types sequence --formats svg
+dotnet.eShop.Architecture.Cli draw-diagrams --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.*.Components.*.Interfaces.* dotnet.eShop.Architecture.SoftwareSystems.CatalogApi.Containers.*.Components.*.Interfaces.* --types sequence --formats svg
 ```
 This command will generate **Plant UML - Sequence** diagrams of **Component interface** Scope and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of  **BasketApi** and **CatalogApi** Software Systems in ```dotnet.eShop.Architecture``` **Namespace**. It will use **YAML** AaC (```aac-reader-strategy```) that is saved in ```.yaml``` files located in  **dotnet.eShop.Architecture\Yaml** directory (```aac-input-paths```) 
 
@@ -162,7 +188,7 @@ Use ```query-use-flows``` command to finds all interface(s) that Use given inter
  
 ### Usage  
 ```bat
-C4InterFlow.Cli query-use-flows [options]
+dotnet.eShop.Architecture.Cli query-use-flows [options]
 ```
 
 ### Options
@@ -268,7 +294,7 @@ dotnet:
 **When** the following command is executed
 
 ```bat
-C4InterFlow.Cli query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
+dotnet.eShop.Architecture.Cli query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
 ```
 
 **Then** the following result will be returned
@@ -281,7 +307,7 @@ dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.R
 **When** the following command is executed
 
 ```bat
-C4InterFlow.Cli query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync --include-self
+dotnet.eShop.Architecture.Cli query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync --include-self
 ```
 
 **Then** the following result will be returned
@@ -295,7 +321,7 @@ dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.R
 **When** the following command is executed
 
 ```bat
-C4InterFlow.Cli query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync --include-self --recursive
+dotnet.eShop.Architecture.Cli query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync --include-self --recursive
 ```
 
 **Then** the following result will be returned
