@@ -8,6 +8,6 @@ AaC is generated from C# source code
 - [YAML AaC](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Yaml)
 
 ## Diagrams
-Diagrams are generated from both **C#** and **YAML** AaC (the results are identical) for all **Scope**, **Level of Details**, **Types** and **Formats**.
+Diagrams (generated and tested with both **C#** and **YAML** AaC) for all **Scope**, **Level of Details**, **Types** and **Formats**.
 - [Diagrams](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams)
 
