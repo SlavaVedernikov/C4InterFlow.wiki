@@ -2,7 +2,7 @@
 
 # What is C4InterFlow?
 
-**C4InterFlow** is a comprehensive **Application Architecture** focused **toolchain** designed for anyone in an organisation, who wants to either **contribute** to (or just to **explore**) the Application Architecture **documentation**.  
+**C4InterFlow** is a comprehensive **Application Architecture** focused **framework** designed for anyone in an organisation, who wants to either **contribute** to (or just to **explore**) the Application Architecture **documentation**.  
 
 ## Capabilities map
 
