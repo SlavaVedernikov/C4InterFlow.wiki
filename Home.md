@@ -317,7 +317,7 @@ C4InterFlow can generate the following diagrams **Types**:
 
 ![C4 InterFlow - Diagrams Type - C4](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Interfaces/Update%20Basket/Component%20-%20C4.svg)
 
-- **C4 Sequence** - a Plant UML Sequence diagram that can be generated for the following Scopes:
+- **C4 Sequence** - a Plant UML Sequence diagram (styled like all other C4 diagrams) that can be generated for the following Scopes:
   - Software System Interface
   - Container Interface
   - Component Interface
