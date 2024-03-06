@@ -382,12 +382,12 @@ This will select all Interfaces of Software Systems in <code>dotnet.eShop.Archit
 
 # Getting Started
 
-- Choose a strategy for Architecture as Code generation.
-- Get your teams to own their Architecture by expressing it in **YAML** or **C#** code
+- Choose an approach for expressing Architecture as Code (AaC) i.e. C# or YAML
+- Choose the [C4InterFlow toolchain Track](https://github.com/SlavaVedernikov/C4InterFlow#toolchain-tracks) you'd like use to eventually arrive to the Application Architecture Diagrams
+- Check out the [Samples](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Samples)
+- Explore the [CLI capabilities](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) available out-of-the-box with C4InterFlow
+- Get your teams to own their Architecture
   - Use automation to bring AaC from multiple Repos into a centralised Architecture Repo and use it to generate diagrams for the whole Enterprise.
-- Utilize a set of [CLI capabilities](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) via C4InterFlow CLI App
-- Expose CLI capabilities via your own C# Console Application.
-  - It's a good way of extending it with custom commands.
 
 # Support
 
