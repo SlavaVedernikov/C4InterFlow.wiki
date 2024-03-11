@@ -4,10 +4,6 @@
 
 **C4InterFlow** is a comprehensive **Application Architecture** focused **framework** designed for anyone in an organisation, who wants to either **contribute** to (or just to **explore**) the Application Architecture **documentation**.  
 
-## Capabilities map
-
-![C4InterFlow - Overview](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/C4InterFlow%20-%20overview.gif)
-
 # Concepts
 
 ## Structural concepts
