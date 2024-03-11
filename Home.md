@@ -375,33 +375,6 @@ This will select all Interfaces of all Containers of all Software Systems in <co
 #### Example 6
 <pre><code>dotnet.eShop.Architecture.SoftwareSystems.*.Interfaces.*</code></pre>
 This will select all Interfaces of Software Systems in <code>dotnet.eShop.Architecture</code> Namespace.
- 
-# System Requirements
-
-- Java PlantUML .jar (embedded within the project).
-
-# Getting Started
-
-- Choose an approach for expressing Architecture as Code (AaC) i.e. C# or YAML
-- Choose the [C4InterFlow toolchain Track](https://github.com/SlavaVedernikov/C4InterFlow#toolchain-tracks) you'd like use to eventually arrive to the Application Architecture Diagrams
-- Check out the [Samples](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Samples)
-- Explore the [CLI capabilities](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) available out-of-the-box with C4InterFlow
-- Get your teams to own their Architecture
-  - Use automation to bring AaC from multiple Repos into a centralised Architecture Repo and use it to generate diagrams for the whole Enterprise.
-
-# Support
-
-- For help or to report issues, please raise [GitHub issues](https://github.com/SlavaVedernikov/C4InterFlow/issues).
-
-# Contributions
-
-- Adhere to .NET coding standards.
-- Work on approved issues only.
-- Submit contributions via Pull Requests for review.
-
-# Acknowledgements
-
-- Inspired by the [C4 Model](https://c4model.com/), [C4-PlantUML project](https://github.com/plantuml-stdlib/C4-PlantUML), and [c4sharp project](https://github.com/your-github-repo/c4sharp).
 
 ---
 Note: This document is subject to change. Users are encouraged to check back regularly for updates.
