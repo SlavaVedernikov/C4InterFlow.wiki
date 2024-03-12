@@ -105,7 +105,7 @@ dotnet.eShop.Architecture.Cli draw-diagrams [options]
 
 #### Business processes
 
-```-bp```, ```--business-processes```: The full names of Business Process types for which to draw the Diagram(s). **Multiple values** are allowed.
+```-bp```, ```--business-processes```: The aliases of Business Process for which to draw the Diagram(s). **Multiple values** are allowed.
 
 
 #### Scopes
