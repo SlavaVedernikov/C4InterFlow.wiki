@@ -129,6 +129,7 @@ Possible values:
 Possible values:  
 ```c4```  
 ```c4-static```  
+```c4-sequence```  
 ```sequence```
 
 #### Levels of Details
