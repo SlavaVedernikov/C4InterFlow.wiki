@@ -8,9 +8,9 @@
 
 ## Structural concepts
 
-### C4Interflow Metamodel
+### C4InterFlow Metamodel
 
-![C4 InterFlow - Metamodel](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/C4InterFlow%20-%20metamodel.png)
+![C4InterFlow - Metamodel](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/C4InterFlow%20-%20metamodel.png)
 
 ### Person, Software System, Container and Component
 
