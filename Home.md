@@ -25,9 +25,9 @@ C4InterFlow introduces two new concepts: **Interface** and **Flow**. Multiple In
 In C4InterFlow a Business Process can be constructed with one or more Activities that are performed by Actors. Each Activity has to have a Flow, which has to use at least one Interface to be complete.
 
 ## Architecture as Code (AaC) Domain Specific Language (DSL)
-Each structure can be expressed using C4InterFlow Architecture as Code **DSL** either in **C#** or in **YAML**. A single AaC file can have as little as one structure in it, or it can have all structures for the entire Namespace in it. In theory, you can even have all Namespaces and all of their structures stored in a single AaC file.
+Each structure can be expressed using C4InterFlow Architecture as Code **DSL** either in **C#**, **YAML** or **JSON**. A single AaC file can have as little as one structure in it, or it can have all structures for the entire Namespace in it. In theory, you can even have all Namespaces and all of their structures stored in a single AaC file.
 
-Below are some examples of AaC in C# and YAML
+Below are some examples of AaC in C#, YAML and JSON
 
 ### Software System
 
@@ -71,7 +71,26 @@ dotnet:
           Containers: {}
           Interfaces: {}
 ```
-
+#### JSON
+```json
+{
+    "dotnet": {
+        "eShop": {
+            "Architecture": {
+                "SoftwareSystems": {
+                    "BasketApi": {
+                        "Label": "Basket Api",
+                        "Boundary": "Internal",
+                        "Description": "",
+                        "Containers": {},
+                        "Interfaces": {}
+                    }
+                }
+            }
+        }
+    }
+}
+```
 ### Container
 
 #### C#
@@ -133,7 +152,33 @@ dotnet:
               Entities: {}
 
 ```
-
+#### JSON
+```json
+{
+    "dotnet": {
+        "eShop": {
+            "Architecture": {
+                "SoftwareSystems": {
+                    "BasketApi": {
+                        "Containers": {
+                            "Grpc": {
+                                "Label": "Grpc",
+                                "Description": "",
+                                "ContainerType": "Api",
+                                "Boundary": "Internal",
+                                "Technology": "",
+                                "Components": {},
+                                "Interfaces": {},
+                                "Entities": {}
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+```
 ### Component
 
 #### C#
@@ -190,7 +235,34 @@ dotnet:
                   Technology: ''
                   Interfaces: {}
 ```
-
+#### JSON
+```json
+{
+    "dotnet": {
+        "eShop": {
+            "Architecture": {
+                "SoftwareSystems": {
+                    "BasketApi": {
+                        "Containers": {
+                            "Grpc": {
+                                "Components": {
+                                    "BasketService": {
+                                        "Label": "Basket Service",
+                                        "ComponentType": "None",
+                                        "Description": "",
+                                        "Technology": "",
+                                        "Interfaces": {}
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+```
 ### Component Interface
 
 #### C#
@@ -273,6 +345,59 @@ dotnet:
                       Output: ''
                       OutputTemplate: ''
 
+```
+
+#### JSON
+```json
+{
+    "dotnet": {
+        "eShop": {
+            "Architecture": {
+                "SoftwareSystems": {
+                    "BasketApi": {
+                        "Containers": {
+                            "Grpc": {
+                                "Components": {
+                                    "BasketService": {
+                                        "Interfaces": {
+                                            "GetBasket": {
+                                                "Label": "Get Basket",
+                                                "Description": "",
+                                                "Path": "",
+                                                "IsPrivate": false,
+                                                "Protocol": "",
+                                                "Flows": [
+                                                    {
+                                                        "Type": "Use",
+                                                        "Expression": "dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync"
+                                                    },
+                                                    {
+                                                        "Type": "If",
+                                                        "Expression": "data is not null",
+                                                        "Flows": [
+                                                            {
+                                                                "Type": "Use",
+                                                                "Expression": "dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse"
+                                                            }
+                                                        ]
+                                                    }
+                                                ],
+                                                "Input": "",
+                                                "InputTemplate": "",
+                                                "Output": "",
+                                                "OutputTemplate": ""
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
 ```
 ## Visualisation
 
