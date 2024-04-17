@@ -30,12 +30,13 @@ All command support ```-?```, ```-h```, ```--help``` option that shows help and 
 
 ## Generating Architecture as Code (AaC)
 
-Use ```execute-aac-strategy``` command to generate AaC in either **C#** or **YAML**. AaC can be generated either from **C#** source code or from **CSV Architecture Catalogue** making the following four scenarios possible:
+Use ```execute-aac-strategy``` command to generate AaC in either **C#**, **YAML** or **JSON**. AaC can be generated either from **C#** source code or from **CSV Architecture Catalogue** making the following four scenarios possible:
 
 1. Generating **C#** AaC from **C#** source code
 2. Generating **C#** AaC from **CSV Architecture Catalogue**
 3. Generating **YAML** AaC from **C#** source code
 4. Generating **YAML** AaC from **CSV Architecture Catalogue**
+4. Generating **JSON** AaC from **CSV Architecture Catalogue**
 
 **NOTE**: More scenarios may be supported out-of-the-box in the future. C4InterFlow is using **Strategy** pattern and **Generic** interfaces, which allow for custom implementations of any unsupported scenarios. 
  
@@ -78,7 +79,7 @@ dotnet.eShop.Architecture.Cli execute-aac-strategy --aac-root-namespace dotnet.e
 
 ## Drawing diagrams
 
-Use ```draw-diagrams``` command to draw diagrams of different **Types**, **Scopes** and **Level of Details** using AaC in either **C#** or **YAML**.
+Use ```draw-diagrams``` command to draw diagrams of different **Types**, **Scopes** and **Level of Details** using AaC in either **C#**, **YAML** or **JSON**.
 
 ### Usage  
 ```bat
@@ -185,7 +186,7 @@ This command will generate **Plant UML - Sequence** diagrams of **Component inte
 
 ## Generate Documentation
 
-Use ```generate-documentation``` command to generate documentation using [Liquid templates](https://shopify.github.io/liquid/) based on AaC data in either **C#** or **YAML**.
+Use ```generate-documentation``` command to generate documentation using [Liquid templates](https://shopify.github.io/liquid/) based on AaC data in either **C#**, **YAML** or **JSON**.
 
 ### Usage  
 ```bat
