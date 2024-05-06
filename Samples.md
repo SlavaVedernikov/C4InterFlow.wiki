@@ -5,7 +5,7 @@
 ## Diagrams
 Diagrams (generated and tested with both **C#** and **YAML** AaC) for all **Scope**, **Level of Details**, **Types** and **Formats**.
 - [Diagram files](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams)
-- [Diagrams Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/dotnet-eshop/)
+- [Samples Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/dotnet-eshop/)
 
 | Basket API | Catalog API |
 |:-------:|:-------:|
@@ -23,7 +23,7 @@ Learn more about [E-Shop sample](https://github.com/SlavaVedernikov/C4InterFlow/
 ## Diagrams
 Diagrams are generated from **YAML** AaC/BPaC for all **Scope**, **Level of Details**, **Types** and **Formats**.
 - [Diagram files](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/E-Commerce%20Platform/Yaml/Diagrams)
-- [Diagrams Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/)
+- [Samples Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/)
 
 [![E-Commerce Platform Sample - Container - C4](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/Software%20Systems/Context%20-%20C4%20Static.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/)
 
@@ -39,7 +39,7 @@ Learn more about [E-Commerce Platform - YAML AaC sample](https://github.com/Slav
 ## Diagrams
 Diagrams are generated from **YAML** AaC/BPaC for all **Scope**, **Level of Details**, **Types** and **Formats**.
 - [Diagram files](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/Internet%20Banking%20System/Yaml/Diagrams)
-- [Diagrams Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/internet-banking-system/)
+- [Samples Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/internet-banking-system/)
 
 [![Internet Banking System Sample - Container - C4](https://c4interflow.github.io/architecture-as-code-samples-visualiser/internet-banking-system/Software%20Systems/Container%20-%20C4.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/internet-banking-system)
 
@@ -55,7 +55,7 @@ Learn more about [Internet Banking System - YAML AaC sample](https://github.com/
 ## Diagrams
 Diagrams are generated from **YAML** AaC/BPaC for all **Scope**, **Level of Details**, **Types** and **Formats**.
 - [Diagram files](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/TraderX/CSV/Diagrams)
-- [Diagrams Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/trader-x/)
+- [Samples Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/trader-x/)
 
 [![Internet Banking System Sample - Container - C4](https://c4interflow.github.io/architecture-as-code-samples-visualiser/trader-x/Software%20Systems/Container%20-%20C4.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/trader-x)
   
