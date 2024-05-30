@@ -1,4 +1,9 @@
-![C4 InterFlow - Logo](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/Logo%20-%20with%20text%20180x180.png)
+<div align="center">
+    <a href="#"><img src="https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/Logo%20-%20with%20text%20180x180.png" alt="C4 InterFlow - Logo"></a>
+</div>
+<div align="center">
+    <strong>C4InterFlow</strong> = <strong>C4</strong> Model + <strong>Inter</strong>faces + <strong>Flow</strong>s</h1>
+</div>
 
 # What is C4InterFlow?
 
