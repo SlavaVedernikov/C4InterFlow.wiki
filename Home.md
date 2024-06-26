@@ -462,7 +462,8 @@ The table below summarises diagram **Types** supported for different **Scopes** 
 
 | Scope / Level of Details | Context | Container | Component |
 |--------------------------|---------|-----------|-----------|
-| **Software Systems**         | C4 Static<br>C4 | C4 Static<br>C4 | |
+| **All Software Systems**         | C4 Static<br>C4 | C4 Static<br>C4 | C4 Static<br>C4 |
+| **Namespace**         | C4 Static<br>C4 | C4 Static<br>C4 | C4 Static<br>C4 |
 | **Software System**          | C4 Static<br>C4 | C4 Static<br>C4 | C4 Static<br>C4 |
 | **Software System Interface** | C4 Static<br>C4<br>Sequence | | |
 | **Container**                | | C4 Static<br>C4 | C4 Static<br>C4 |
