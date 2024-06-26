@@ -121,7 +121,7 @@ Possible values:
 ```container-interface```  
 ```software-system```  
 ```software-system-interface```  
-```namespace``` 
+```namespace```   
 ```all-software-systems```  
 
 #### Types
