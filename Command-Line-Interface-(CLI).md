@@ -237,7 +237,7 @@ The documentation files will be saved with template's <FILE_NAME> e.g. when ```S
 ### Usage Examples
 #### Example 1
 ```bat
-C4InterFlow.Cli generate-documentation --structures BigBankPlc.SoftwareSystems.* BigBankPlc.SoftwareSystems.*.Containers.* --templates-dir ".\Templates" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --aac-input-paths ".\Architecture" --output-dir ".\Diagrams" --file-extension "md"
+C4InterFlow.Cli generate-documentation --structures BigBankPlc.SoftwareSystems.* BigBankPlc.SoftwareSystems.*.Containers.* --templates-dir ".\Templates" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --aac-input-paths ".\Architecture" --output-dir ".\Diagrams\BigBankPlc" --file-extension "md"
 ```
 This command will generate ```.md``` documentation for all **Software Systems** and **Containers** in ```BigBankPlc``` **Namespace**. It will use **Yaml** AaC (```aac-reader-strategy```) and Liquid templates located in ```.\Templates``` directory.
 
