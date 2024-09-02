@@ -42,11 +42,11 @@ Below are some examples of AaC in C#, YAML and JSON
 using C4InterFlow.Structures;
 using C4InterFlow.Structures.Interfaces;
 
-namespace dotnet.eShop.Architecture.SoftwareSystems
+namespace DotNetEShop.SoftwareSystems
 {
     public partial class BasketApi : ISoftwareSystemInstance
     {
-        private static readonly string ALIAS = "dotnet.eShop.Architecture.SoftwareSystems.BasketApi";
+        private static readonly string ALIAS = "DotNetEShop.SoftwareSystems.BasketApi";
         public static SoftwareSystem Instance => new SoftwareSystem(ALIAS, "Basket Api")
         {
             Description = "",
@@ -65,35 +65,29 @@ namespace dotnet.eShop.Architecture.SoftwareSystems
 ```
 #### YAML
 ```yaml
-dotnet:
-  eShop:
-    Architecture:
-      SoftwareSystems:
-        BasketApi:
-          Label: Basket Api
-          Boundary: Internal
-          Description: ''
-          Containers: {}
-          Interfaces: {}
+DotNetEShop:
+  SoftwareSystems:
+    BasketApi:
+      Label: Basket Api
+      Boundary: Internal
+      Description: ''
+      Containers: {}
+      Interfaces: {}
 ```
 #### JSON
 ```json
 {
-    "dotnet": {
-        "eShop": {
-            "Architecture": {
-                "SoftwareSystems": {
-                    "BasketApi": {
-                        "Label": "Basket Api",
-                        "Boundary": "Internal",
-                        "Description": "",
-                        "Containers": {},
-                        "Interfaces": {}
-                    }
-                }
-            }
-        }
+  "DotNetEShop": {
+    "SoftwareSystems": {
+      "BasketApi": {
+        "Label": "Basket Api",
+        "Boundary": "Internal",
+        "Description": "",
+        "Containers": {},
+        "Interfaces": {}
+      }
     }
+  }
 }
 ```
 ### Container
@@ -104,7 +98,7 @@ dotnet:
 using C4InterFlow.Structures;
 using C4InterFlow.Structures.Interfaces;
 
-namespace dotnet.eShop.Architecture.SoftwareSystems
+namespace DotNetEShop.SoftwareSystems
 {
     public partial class BasketApi
     {
@@ -112,10 +106,10 @@ namespace dotnet.eShop.Architecture.SoftwareSystems
         {
             public partial class Grpc : IContainerInstance
             {
-                private static readonly string ALIAS = "dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc";
-                public static Container Instance => new Container(dotnet.eShop.Architecture.SoftwareSystems.BasketApi.ALIAS, ALIAS, "Grpc")
+                private static readonly string ALIAS = "DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc";
+                public static Container Instance => new Container(DotNetEShop.SoftwareSystems.BasketApi.ALIAS, ALIAS, "Grpc")
                 {
-                    ContainerType = ContainerType.Api,
+                    ContainerType = ContainerType.None,
                     Description = "",
                     Technology = "",
                     Boundary = Boundary.Internal
@@ -140,48 +134,42 @@ namespace dotnet.eShop.Architecture.SoftwareSystems
 
 #### YAML
 ```yaml
-dotnet:
-  eShop:
-    Architecture:
-      SoftwareSystems:
-        BasketApi:
-          Containers:
-            Grpc:
-              Label: Grpc
-              Description: ''
-              ContainerType: Api
-              Boundary: Internal
-              Technology: ''
-              Components: {}
-              Interfaces: {}
-              Entities: {}
+DotNetEShop:
+  SoftwareSystems:
+    BasketApi:
+      Containers:
+        Grpc:
+          Label: Grpc
+          Description: ''
+          ContainerType: None
+          Boundary: Internal
+          Technology: ''
+          Components: {}
+          Interfaces: {}
+          Entities: {}
 
 ```
 #### JSON
 ```json
 {
-    "dotnet": {
-        "eShop": {
-            "Architecture": {
-                "SoftwareSystems": {
-                    "BasketApi": {
-                        "Containers": {
-                            "Grpc": {
-                                "Label": "Grpc",
-                                "Description": "",
-                                "ContainerType": "Api",
-                                "Boundary": "Internal",
-                                "Technology": "",
-                                "Components": {},
-                                "Interfaces": {},
-                                "Entities": {}
-                            }
-                        }
-                    }
-                }
-            }
+  "DotNetEShop": {
+    "SoftwareSystems": {
+      "BasketApi": {
+        "Containers": {
+          "Grpc": {
+            "Label": "Grpc",
+            "Description": "",
+            "ContainerType": "None",
+            "Boundary": "Internal",
+            "Technology": "",
+            "Components": {},
+            "Interfaces": {},
+            "Entities": {}
+          }
         }
+      }
     }
+  }
 }
 ```
 ### Component
@@ -192,7 +180,7 @@ dotnet:
 using C4InterFlow.Structures;
 using C4InterFlow.Structures.Interfaces;
 
-namespace dotnet.eShop.Architecture.SoftwareSystems
+namespace DotNetEShop.SoftwareSystems
 {
     public partial class BasketApi
     {
@@ -204,8 +192,8 @@ namespace dotnet.eShop.Architecture.SoftwareSystems
                 {
                     public partial class BasketService : IComponentInstance
                     {
-                        private static readonly string ALIAS = "dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService";
-                        public static Component Instance => new Component(dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.ALIAS, ALIAS, "Basket Service")
+                        private static readonly string ALIAS = "DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService";
+                        public static Component Instance => new Component(DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.ALIAS, ALIAS, "Basket Service")
                         {
                             ComponentType = ComponentType.None,
                             Description = "",
@@ -225,47 +213,41 @@ namespace dotnet.eShop.Architecture.SoftwareSystems
 
 #### YAML
 ```yaml
-dotnet:
-  eShop:
-    Architecture:
-      SoftwareSystems:
-        BasketApi:
-          Containers:
-            Grpc:
-              Components:
-                BasketService:
-                  Label: Basket Service
-                  ComponentType: None
-                  Description: ''
-                  Technology: ''
-                  Interfaces: {}
+DotNetEShop:
+  SoftwareSystems:
+    BasketApi:
+      Containers:
+        Grpc:
+          Components:
+            BasketService:
+              Label: Basket Service
+              ComponentType: None
+              Description: ''
+              Technology: ''
+              Interfaces: {}
 ```
 #### JSON
 ```json
 {
-    "dotnet": {
-        "eShop": {
-            "Architecture": {
-                "SoftwareSystems": {
-                    "BasketApi": {
-                        "Containers": {
-                            "Grpc": {
-                                "Components": {
-                                    "BasketService": {
-                                        "Label": "Basket Service",
-                                        "ComponentType": "None",
-                                        "Description": "",
-                                        "Technology": "",
-                                        "Interfaces": {}
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
+  "DotNetEShop": {
+    "SoftwareSystems": {
+      "BasketApi": {
+        "Containers": {
+          "Grpc": {
+            "Components": {
+              "BasketService": {
+                "Label": "Basket Service",
+                "ComponentType": "None",
+                "Description": "",
+                "Technology": "",
+                "Interfaces": {}
+              }
             }
+          }
         }
+      }
     }
+  }
 }
 ```
 ### Component Interface
@@ -276,7 +258,7 @@ dotnet:
 using C4InterFlow.Structures;
 using C4InterFlow.Structures.Interfaces;
 
-namespace dotnet.eShop.Architecture.SoftwareSystems
+namespace DotNetEShop.SoftwareSystems
 {
     public partial class BasketApi
     {
@@ -292,17 +274,17 @@ namespace dotnet.eShop.Architecture.SoftwareSystems
                         {
                             public partial class GetBasket : IInterfaceInstance
                             {
-                                private static readonly string ALIAS = "dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.GetBasket";
-                                public static Interface Instance => new Interface(dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.ALIAS, ALIAS, "Get Basket")
+                                private static readonly string ALIAS = "DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.GetBasket";
+                                public static Interface Instance => new Interface(DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.ALIAS, ALIAS, "Get Basket")
                                 {
                                     Description = "",
                                     Path = "",
                                     IsPrivate = false,
                                     Protocol = "",
                                     Flow = new Flow(ALIAS)
-                                    	.Use("dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync")
+                                    	.Use("DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync")
                                     	.If(@"data is not null")
-                                    		.Use("dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse")
+                                    		.Use("DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse")
                                     	.EndIf(),
                                     Input = "",
                                     InputTemplate = "",
@@ -321,87 +303,81 @@ namespace dotnet.eShop.Architecture.SoftwareSystems
 
 #### YAML
 ```yaml
-dotnet:
-  eShop:
-    Architecture:
-      SoftwareSystems:
-        BasketApi:
-          Containers:
-            Grpc:
-              Components:
-                BasketService:
-                  Interfaces:
-                    GetBasket:
-                      Label: Get Basket
-                      Description: ''
-                      Path: ''
-                      IsPrivate: false
-                      Protocol: ''
-                      Flows:
-                      - Type: Use
-                        Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync
-                      - Type: If
-                        Expression: data is not null
-                        Flows:
-                        - Type: Use
-                          Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse
-                      Input: ''
-                      InputTemplate: ''
-                      Output: ''
-                      OutputTemplate: ''
+DotNetEShop:
+  SoftwareSystems:
+    BasketApi:
+      Containers:
+        Grpc:
+          Components:
+            BasketService:
+              Interfaces:
+                GetBasket:
+                  Label: Get Basket
+                  Description: ''
+                  Path: ''
+                  IsPrivate: false
+                  Protocol: ''
+                  Flows:
+                  - Type: Use
+                    Expression: DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync
+                  - Type: If
+                    Expression: data is not null
+                    Flows:
+                    - Type: Use
+                      Expression: DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse
+                  Input: ''
+                  InputTemplate: ''
+                  Output: ''
+                  OutputTemplate: ''
 
 ```
 
 #### JSON
 ```json
 {
-    "dotnet": {
-        "eShop": {
-            "Architecture": {
-                "SoftwareSystems": {
-                    "BasketApi": {
-                        "Containers": {
-                            "Grpc": {
-                                "Components": {
-                                    "BasketService": {
-                                        "Interfaces": {
-                                            "GetBasket": {
-                                                "Label": "Get Basket",
-                                                "Description": "",
-                                                "Path": "",
-                                                "IsPrivate": false,
-                                                "Protocol": "",
-                                                "Flows": [
-                                                    {
-                                                        "Type": "Use",
-                                                        "Expression": "dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync"
-                                                    },
-                                                    {
-                                                        "Type": "If",
-                                                        "Expression": "data is not null",
-                                                        "Flows": [
-                                                            {
-                                                                "Type": "Use",
-                                                                "Expression": "dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse"
-                                                            }
-                                                        ]
-                                                    }
-                                                ],
-                                                "Input": "",
-                                                "InputTemplate": "",
-                                                "Output": "",
-                                                "OutputTemplate": ""
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
+  "DotNetEShop": {
+    "SoftwareSystems": {
+      "BasketApi": {
+        "Containers": {
+          "Grpc": {
+            "Components": {
+              "BasketService": {
+                "Interfaces": {
+                  "GetBasket": {
+                    "Label": "Get Basket",
+                    "Description": "",
+                    "Path": "",
+                    "IsPrivate": false,
+                    "Protocol": "",
+                    "Flows": [
+                      {
+                        "Type": "Use",
+                        "Expression": "DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync"
+                      },
+                      {
+                        "Type": "If",
+                        "Expression": "data is not null",
+                        "Flows": [
+                          {
+                            "Type": "Use",
+                            "Expression": "DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse"
+                          }
+                        ]
+                      }
+                    ],
+                    "Input": "",
+                    "InputTemplate": "",
+                    "Output": "",
+                    "OutputTemplate": ""
+                  }
                 }
+              }
             }
+          }
         }
+      }
     }
+  }
 }
 ```
 ## Visualisation
@@ -419,7 +395,7 @@ Below are example of **C4** diagrams auto-generated by C4InterFlow CLI for a **B
 
 | Context (Level 1) | Container (Level 2) | Component (Level 3) |
 |:-------:|:-------:|:-------:|
-| ![C4 InterFlow - Diagrams Type - C4](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/dotnet/eShop/Architecture/Software%20Systems/Basket%20Api/Context%20-%20C4.svg) | ![C4 InterFlow - Diagrams Type - C4](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/dotnet/eShop/Architecture/Software%20Systems/Basket%20Api/Container%20-%20C4.svg) | ![C4 InterFlow - Diagrams Type - C4](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/dotnet/eShop/Architecture/Software%20Systems/Basket%20Api/Component%20-%20C4.svg)
+| ![C4 InterFlow - Diagrams Type - C4](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop/Diagrams/DotNetEShop/Software%20Systems/Basket%20Api/Context%20-%20C4.svg) | ![C4 InterFlow - Diagrams Type - C4](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop/Diagrams/DotNetEShop/Software%20Systems/Basket%20Api/Container%20-%20C4.svg) | ![C4 InterFlow - Diagrams Type - C4](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop/Diagrams/DotNetEShop/Software%20Systems/Basket%20Api/Component%20-%20C4.svg)
 
 ### Diagram Scope
 C4InterFlow can draw diagrams which include various number of Interfaces, covering different sub-sets of Application Architecture landscape. The size of such sub-set can be expressed with the concept of **Scope**. At the moment the following Scopes are supported:
@@ -437,11 +413,11 @@ C4InterFlow can draw diagrams which include various number of Interfaces, coveri
 C4InterFlow can generate the following diagrams **Types**:
 - **C4 Static** - a C4 Model Diagram of a specific Scope and at a specific Level Of Details (all Scopes and all Levels of Details are supported), where each "line" has "Uses" label indicating a dependency of a source (from) Structure on a destination (to) Structure
 
-![C4 InterFlow - Diagrams Type - C4 Static](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/dotnet/eShop/Architecture/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Interfaces/Update%20Basket/Component%20-%20C4%20Static.svg)
+![C4 InterFlow - Diagrams Type - C4 Static](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop/Diagrams/DotNetEShop/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Interfaces/Update%20Basket/Component%20-%20C4%20Static.svg)
 
 - **C4** - a C4 Model Diagram of a specific Scope and at a specific Level Of Details (all Scopes and all Levels of Details are supported), where each "line" has one or many labels that correspond to the labels of one or many Interfaces of a destination (to) Structure used by the source (from) Structure 
 
-![C4 InterFlow - Diagrams Type - C4](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/dotnet/eShop/Architecture/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Interfaces/Update%20Basket/Component%20-%20C4.svg)
+![C4 InterFlow - Diagrams Type - C4](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop/Diagrams/DotNetEShop/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Interfaces/Update%20Basket/Component%20-%20C4.svg)
 
 - **C4 Sequence** - a Plant UML Sequence diagram (styled like all other C4 diagrams) that can be generated for the following Scopes:
   - Software System Interface
@@ -449,7 +425,7 @@ C4InterFlow can generate the following diagrams **Types**:
   - Component Interface
   - Business Process
 
-![C4 InterFlow - Diagrams Type - Sequence](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/dotnet/eShop/Architecture/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Interfaces/Update%20Basket/Component%20-%20C4%20Sequence.svg)
+![C4 InterFlow - Diagrams Type - Sequence](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop/Diagrams/DotNetEShop/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Interfaces/Update%20Basket/Component%20-%20C4%20Sequence.svg)
  
 - **Sequence** - a Plant UML Sequence diagram that can be generated for the following Scopes:
   - Software System Interface
@@ -457,7 +433,7 @@ C4InterFlow can generate the following diagrams **Types**:
   - Component Interface
   - Business Process
 
-![C4 InterFlow - Diagrams Type - Sequence](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams/dotnet/eShop/Architecture/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Interfaces/Update%20Basket/Component%20-%20Sequence.svg)
+![C4 InterFlow - Diagrams Type - Sequence](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop/Diagrams/DotNetEShop/Software%20Systems/Basket%20Api/Containers/Grpc/Components/Basket%20Service/Interfaces/Update%20Basket/Component%20-%20Sequence.svg)
 
 The table below summarises diagram **Types** supported for different **Scopes** and **Level of Details**
 
