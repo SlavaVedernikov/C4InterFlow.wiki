@@ -386,6 +386,7 @@ C4InterFlow.Cli query-use-flows --aac-input-paths "DotNetEShop\Yaml" --aac-reade
 
 **Then** the following result will be returned
 ```
+DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
 DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.UpdateBasket
 DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
 ```
