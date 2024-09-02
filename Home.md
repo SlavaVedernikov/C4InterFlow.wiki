@@ -456,28 +456,28 @@ Both **C#** and **YAML** AaC can be queried using **JSON Path**-like syntax. Bel
 When using C4InterFlow CLI to generate the diagrams you need to provide a list of Interfaces, which you'd like to be examined for a given Draw Diagrams command execution. You can list all interfaces by their full paths, but that can result in a lengthy command. You can use a ```*``` wildcard to indicate that you want to discover all Interfaces at specific location in AaC. Consider the following examples of query expressions:
 
 #### Example 1
-<pre><code>dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.*</code></pre>
-This will select all Interfaces of <code>RedisBasketRepository</code> Component of <code>Data</code> Container of <code>BasketApi</code> Software System in <code>dotnet.eShop.Architecture</code> Namespace.
+<pre><code>DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.*</code></pre>
+This will select all Interfaces of <code>RedisBasketRepository</code> Component of <code>Data</code> Container of <code>BasketApi</code> Software System in <code>DotNetEShop</code> Namespace.
 
 #### Example 2
-<pre><code>dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.*.Interfaces.*</code></pre>
-This will select all Interfaces of all Components of <code>Data</code> Container of <code>BasketApi</code> Software System in <code>dotnet.eShop.Architecture</code> Namespace.
+<pre><code>DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.*.Interfaces.*</code></pre>
+This will select all Interfaces of all Components of <code>Data</code> Container of <code>BasketApi</code> Software System in <code>DotNetEShop</code> Namespace.
 
 #### Example 3
-<pre><code>dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.*.Components.*.Interfaces.*</code></pre>
-This will select all Interfaces of all Components of all Container of <code>BasketApi</code> Software System in <code>dotnet.eShop.Architecture</code> Namespace.
+<pre><code>DotNetEShop.SoftwareSystems.BasketApi.Containers.*.Components.*.Interfaces.*</code></pre>
+This will select all Interfaces of all Components of all Container of <code>BasketApi</code> Software System in <code>DotNetEShop</code> Namespace.
 
 #### Example 4
-<pre><code>dotnet.eShop.Architecture.SoftwareSystems.*.Containers.*.Components.*.Interfaces.*</code></pre>
-This will select all Interfaces of all Components of all Containers of all Software Systems in <code>dotnet.eShop.Architecture</code> Namespace.
+<pre><code>DotNetEShop.SoftwareSystems.*.Containers.*.Components.*.Interfaces.*</code></pre>
+This will select all Interfaces of all Components of all Containers of all Software Systems in <code>DotNetEShop</code> Namespace.
 
 #### Example 5
-<pre><code>dotnet.eShop.Architecture.SoftwareSystems.*.Containers.*.Interfaces.*</code></pre>
-This will select all Interfaces of all Containers of all Software Systems in <code>dotnet.eShop.Architecture</code> Namespace.
+<pre><code>DotNetEShop.SoftwareSystems.*.Containers.*.Interfaces.*</code></pre>
+This will select all Interfaces of all Containers of all Software Systems in <code>DotNetEShop</code> Namespace.
 
 #### Example 6
-<pre><code>dotnet.eShop.Architecture.SoftwareSystems.*.Interfaces.*</code></pre>
-This will select all Interfaces of Software Systems in <code>dotnet.eShop.Architecture</code> Namespace.
+<pre><code>DotNetEShop.SoftwareSystems.*.Interfaces.*</code></pre>
+This will select all Interfaces of Software Systems in <code>DotNetEShop</code> Namespace.
 
 ---
 Note: This document is subject to change. Users are encouraged to check back regularly for updates.
