@@ -1,5 +1,5 @@
 # Overview
-At the moment it is recommended to created a C# Console Application per Application Architecture project e.g. [dotnet.eShop.Architecture.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/dotnet.eShop.Architecture.Cli) was created specifically for [E-Shop sample .NET application ](https://github.com/dotnet/eShop).  
+At the moment it is recommended to created a C# Console Application per Application Architecture project e.g. [DotNetEShop.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/DotNetEShop.Cli) was created specifically for [E-Shop sample .NET application ](https://github.com/dotnet/eShop).  
 
 The Console Application should reference `C4InterFlow.Automation` package.
 
@@ -22,7 +22,7 @@ var root = RootCommandBuilder
 await root.Run();
 ```
 
-All custom AaC Read/Write Strategies can also be implemented in this Console Application e.g. [CSharpToCSharpBasketApiAaCGenerator](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture.Cli/CSharpToCSharpBasketApiAaCGenerator.cs), [CSharpToYamlBasketApiAaCGenerator](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/dotnet.eShop.Architecture.Cli/CSharpToYamlBasketApiAaCGenerator.cs) etc.
+All custom AaC Read/Write Strategies can also be implemented in this Console Application e.g. [CSharpToCSharpBasketApiAaCGenerator](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop.Cli/CSharpToCSharpBasketApiAaCGenerator.cs), [CSharpToYamlBasketApiAaCGenerator](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop.Cli/CSharpToYamlBasketApiAaCGenerator.cs) etc.
 
 # Commands
 
@@ -42,7 +42,7 @@ Use ```execute-aac-strategy``` command to generate AaC in either **C#**, **YAML*
  
 ### Usage  
 ```bat
-dotnet.eShop.Architecture.Cli execute-aac-strategy [options]
+DotNetEShop.Cli execute-aac-strategy [options]
 ```
 
 ### Options
@@ -69,12 +69,12 @@ dotnet.eShop.Architecture.Cli execute-aac-strategy [options]
 
 #### Example 1
 ```bat
-dotnet.eShop.Architecture.Cli execute-aac-strategy --aac-root-namespace dotnet.eShop.Architecture --aac-output-path dotnet.eShop.Architecture\dotnet.eShop.Architecture.csproj --aac-writer-strategy "dotnet.eShop.Architecture.Cli.CSharpToCSharpBasketApiAaCGenerator, dotnet.eShop.Architecture.Cli" --params software-system-source-path="C:\Repos\eShop-main\src\Basket.API\Basket.API.csproj" --params software-system-name="BasketApi"
+DotNetEShop.Cli execute-aac-strategy --aac-root-namespace DotNetEShop --aac-output-path DotNetEShop\DotNetEShop.csproj --aac-writer-strategy "DotNetEShop.Cli.CSharpToCSharpBasketApiAaCGenerator, DotNetEShop.Cli" --params software-system-source-path="C:\Repos\eShop-main\src\Basket.API\Basket.API.csproj" --params software-system-name="BasketApi"
 ```
 
 #### Example 2
 ```bat
-dotnet.eShop.Architecture.Cli execute-aac-strategy --aac-root-namespace dotnet.eShop.Architecture --aac-output-path dotnet.eShop.Architecture\dotnet.eShop.Architecture\Yaml --aac-writer-strategy "dotnet.eShop.Architecture.Cli.CSharpToYamlCatalogApiAaCGenerator, dotnet.eShop.Architecture.Cli" --params software-system-source-path="C:\Repos\eShop-main\src\Catalog.API\Catalog.API.csproj" --params software-system-name="CatalogApi"
+DotNetEShop.Cli execute-aac-strategy --aac-root-namespace DotNetEShop --aac-output-path DotNetEShop\DotNetEShop\Yaml --aac-writer-strategy "DotNetEShop.Cli.CSharpToYamlCatalogApiAaCGenerator, DotNetEShop.Cli" --params software-system-source-path="C:\Repos\eShop-main\src\Catalog.API\Catalog.API.csproj" --params software-system-name="CatalogApi"
 ```
 
 ## Drawing diagrams
@@ -175,15 +175,15 @@ Possible values:
 ### Usage Examples
 #### Example 1
 ```bat
-C4InterFlow.Cli draw-diagrams --aac-input-paths dotnet.eShop.Architecture.dll --aac-reader-strategy "C4InterFlow.Automation.Readers.CSharpAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.*.Containers.*.Components.*.Interfaces.*
+C4InterFlow.Cli draw-diagrams --aac-input-paths DotNetEShop.dll --aac-reader-strategy "C4InterFlow.Automation.Readers.CSharpAaCReaderStrategy,C4InterFlow.Automation" --interfaces DotNetEShop.SoftwareSystems.*.Containers.*.Components.*.Interfaces.*
 ```
-This command will generate diagrams of all **Types**, all **Scopes** and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of all **Software Systems** in ```dotnet.eShop.Architecture``` **Namespace**. It will use **C#** AaC (```aac-reader-strategy```) that is compiled as **dotnet.eShop.Architecture.dll** (```aac-input-paths```) 
+This command will generate diagrams of all **Types**, all **Scopes** and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of all **Software Systems** in ```DotNetEShop``` **Namespace**. It will use **C#** AaC (```aac-reader-strategy```) that is compiled as **DotNetEShop.dll** (```aac-input-paths```) 
 
 #### Example 2
 ```bat
-C4InterFlow.Cli draw-diagrams --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.*.Components.*.Interfaces.* dotnet.eShop.Architecture.SoftwareSystems.CatalogApi.Containers.*.Components.*.Interfaces.* --types sequence --formats svg
+C4InterFlow.Cli draw-diagrams --aac-input-paths "DotNetEShop\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces DotNetEShop.SoftwareSystems.BasketApi.Containers.*.Components.*.Interfaces.* DotNetEShop.SoftwareSystems.CatalogApi.Containers.*.Components.*.Interfaces.* --types sequence --formats svg
 ```
-This command will generate **Plant UML - Sequence** diagrams of **Component interface** Scope and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of  **BasketApi** and **CatalogApi** Software Systems in ```dotnet.eShop.Architecture``` **Namespace**. It will use **YAML** AaC (```aac-reader-strategy```) that is saved in ```.yaml``` files located in  **dotnet.eShop.Architecture\Yaml** directory (```aac-input-paths```) 
+This command will generate **Plant UML - Sequence** diagrams of **Component interface** Scope and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of  **BasketApi** and **CatalogApi** Software Systems in ```DotNetEShop``` **Namespace**. It will use **YAML** AaC (```aac-reader-strategy```) that is saved in ```.yaml``` files located in  **DotNetEShop\Yaml** directory (```aac-input-paths```) 
 
 ## Generate Documentation
 
@@ -288,63 +288,65 @@ C4InterFlow.Cli query-use-flows [options]
 
 ### Usage Examples
 
-**Give** the Interface ```dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.UpdateBasket``` with the following AaC definition
+**Give** the Interface ```DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.UpdateBasket``` with the following AaC definition
 
 ```yaml
-dotnet:
-  eShop:
-    Architecture:
-      SoftwareSystems:
-        BasketApi:
-          Containers:
-            Grpc:
-              Components:
-                BasketService:
-                  Interfaces:
-                    UpdateBasket:
-                      Label: Update Basket
-                      IsPrivate: false
-                      Flows:
-                      - Type: If
-                        Expression: string.IsNullOrEmpty(userId)
-                        Flows:
-                        - Type: Use
-                          Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.ThrowNotAuthenticated
-                      - Type: Use
-                        Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasket
-                      - Type: Use
-                        Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
-                      - Type: If
-                        Expression: response is null
-                        Flows:
-                        - Type: Use
-                          Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.ThrowBasketDoesNotExist
-                      - Type: Use
-                        Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse
+DotNetEShop:
+  SoftwareSystems:
+    BasketApi:
+      Containers:
+        Grpc:
+          Components:
+            BasketService:
+              Interfaces:
+                UpdateBasket:
+                  Label: Update Basket
+                  Description: ''
+                  Path: ''
+                  IsPrivate: false
+                  Protocol: ''
+                  Flows:
+                  - Type: If
+                    Expression: string.IsNullOrEmpty(userId)
+                    Flows:
+                    - Type: Use
+                      Expression: DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.ThrowNotAuthenticated
+                  - Type: Use
+                    Expression: DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasket
+                  - Type: Use
+                    Expression: DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
+                  - Type: If
+                    Expression: response is null
+                    Flows:
+                    - Type: Use
+                      Expression: DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.ThrowBasketDoesNotExist
+                  - Type: Use
+                    Expression: DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse
 ```
 
-**And** the Interface ```dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync``` with the following AaC definition
+**And** the Interface ```DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync``` with the following AaC definition
 ```yaml
-dotnet:
-  eShop:
-    Architecture:
-      SoftwareSystems:
-        BasketApi:
-          Containers:
-            Data:
-              Components:
-                RedisBasketRepository:
-                  Interfaces:
-                    UpdateBasketAsync:
-                      Label: Update Basket Async
-                      IsPrivate: false
-                      Flows:
-                      - Type: Use
-                        Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
-                      - Type: Use
-                        Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketKey
-                      - Type: Use
-                        Expression: dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync
+DotNetEShop:
+  SoftwareSystems:
+    BasketApi:
+      Containers:
+        Data:
+          Components:
+            RedisBasketRepository:
+              Interfaces:
+                UpdateBasketAsync:
+                  Label: Update Basket Async
+                  Description: ''
+                  Path: ''
+                  IsPrivate: false
+                  Protocol: ''
+                  Flows:
+                  - Type: Use
+                    Expression: DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketKey
+                  - Type: Use
+                    Expression: DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
+                  - Type: Use
+                    Expression: DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync
 ```
 
 #### Example 1
@@ -352,12 +354,12 @@ dotnet:
 **When** the following command is executed
 
 ```bat
-C4InterFlow.Cli query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
+C4InterFlow.Cli query-use-flows --aac-input-paths "DotNetEShop\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
 ```
 
 **Then** the following result will be returned
 ```
-dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
+DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
 ```
 
 #### Example 2
@@ -365,13 +367,13 @@ dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.R
 **When** the following command is executed
 
 ```bat
-C4InterFlow.Cli query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync --include-self
+C4InterFlow.Cli query-use-flows --aac-input-paths "DotNetEShop\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync --include-self
 ```
 
 **Then** the following result will be returned
 ```
-dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
-dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
+DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync
+DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
 ```
 
 #### Example 3
@@ -379,11 +381,11 @@ dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.R
 **When** the following command is executed
 
 ```bat
-C4InterFlow.Cli query-use-flows --aac-input-paths "dotnet.eShop.Architecture\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync --include-self --recursive
+C4InterFlow.Cli query-use-flows --aac-input-paths "DotNetEShop\Yaml" --aac-reader-strategy "C4InterFlow.Automation.Readers.YamlAaCReaderStrategy,C4InterFlow.Automation" --interfaces DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.Interfaces.StringSetAsync --include-self --recursive
 ```
 
 **Then** the following result will be returned
 ```
-dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.UpdateBasket
-dotnet.eShop.Architecture.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
+DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.UpdateBasket
+DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
 ```
