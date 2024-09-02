@@ -6,10 +6,13 @@ The Console Application should reference `C4InterFlow.Automation` package.
 The `Program.cs` file should contain the following code to take advantage of all CLI Commands already implemented in [C4InterFlow.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/C4InterFlow/Cli) namespace.
 
 ```C#
+using System.CommandLine.Builder;
+using System.CommandLine.Parsing;
 using C4InterFlow.Cli.Root;
 using C4InterFlow.Cli.Commands;
+using C4InterFlow.Cli.Extensions;
 
-var root = RootCommandBuilder
+var rootCommandBuilder = RootCommandBuilder
     .CreateDefaultBuilder(args)
     .Configure(context =>
     {
@@ -19,7 +22,8 @@ var root = RootCommandBuilder
         context.Add<ExecuteAaCStrategyCommand>();
     });
 
-await root.Run();
+await new CommandLineBuilder(rootCommandBuilder.Build())
+    .UseDefaults().UseLogging().Build().InvokeAsync(args);
 ```
 
 All custom AaC Read/Write Strategies can also be implemented in this Console Application e.g. [CSharpToCSharpBasketApiAaCGenerator](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop.Cli/CSharpToCSharpBasketApiAaCGenerator.cs), [CSharpToYamlBasketApiAaCGenerator](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/dotnet.eShop/DotNetEShop.Cli/CSharpToYamlBasketApiAaCGenerator.cs) etc.
