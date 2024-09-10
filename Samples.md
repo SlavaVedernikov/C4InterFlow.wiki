@@ -25,7 +25,7 @@ Diagrams are generated from **YAML** AaC/BPaC for all **Scope**, **Level of Deta
 - [Diagram files](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/E-Commerce%20Platform/Yaml/Diagrams)
 - [Samples Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/)
 
-[![E-Commerce Platform Sample - Container - C4](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/Software%20Systems/Context%20-%20C4%20Static.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/)
+[![E-Commerce Platform Sample - Container - C4](https://github.com/C4InterFlow/architecture-as-code-samples-visualiser/blob/master/e-commerce-platform/ECommercePlatform/Context%20-%20C4%20Static.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/)
 
 This sample is using the following C4InterFlow toolchain flow (**Business Processes as Code** coming soon).
 
