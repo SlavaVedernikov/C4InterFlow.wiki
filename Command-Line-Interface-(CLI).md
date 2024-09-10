@@ -189,7 +189,7 @@ C4InterFlow.Cli draw-diagrams --aac-input-paths "DotNetEShop\Yaml" --aac-reader-
 ```
 This command will generate **Plant UML - Sequence** diagrams of **Component interface** Scope and all **Levels of Details** for all **Interfaces** of all **Components** of all **Containers** of  **BasketApi** and **CatalogApi** Software Systems in ```DotNetEShop``` **Namespace**. It will use **YAML** AaC (```aac-reader-strategy```) that is saved in ```.yaml``` files located in  **DotNetEShop\Yaml** directory (```aac-input-paths```) 
 
-## Generate Documentation
+## Generating Documentation
 
 Use ```generate-documentation``` command to generate documentation using [Liquid templates](https://shopify.github.io/liquid/) based on AaC data in either **C#**, **YAML** or **JSON**.
 
@@ -245,6 +245,56 @@ C4InterFlow.Cli generate-documentation --structures BigBankPlc.SoftwareSystems.*
 ```
 This command will generate ```.md``` documentation for all **Software Systems** and **Containers** in ```BigBankPlc``` **Namespace**. It will use **Yaml** AaC (```aac-reader-strategy```) and Liquid templates located in ```.\Templates``` directory.
 
+## Publishing Diagrams and Documentation
+
+Use ```publish-site``` command to publish all Diagrams and Documentation as a website.
+
+### Usage  
+```bat
+C4InterFlow.Cli publish-site [options]
+```
+
+### Options
+
+#### Site Source Directory
+
+```-ssd```, ```--site-source-dir```: The directory where site source can be found (**Required**).
+
+#### Output Directory
+
+```-od```, ```--output-dir```: The output directory for the current command (**Required**).
+
+#### Site Content Sub-Directories
+
+```-scsds```, ```--site-content-sub-dirs```: The sub-directories where site content can be found. **Multiple values** are allowed (**Required**).
+
+#### Site No-Sitemap Sub-Directories
+
+```-snssds```, ```--site-no-sitemap-sub-dirs```: The sub-directories that should be excluded from a sitemap. **Multiple values** are allowed.(**Required**).
+
+#### Diagram Formats
+
+```-f```, ```--formats```: Diagram format(s) to publish. **Multiple values** are allowed.
+
+#### Batch File
+
+```-bf```, ```--batch-file```: The path to .bat (batch) file to be executed by the command. **Default**: ```build.bat```
+
+#### Site Build Directory
+
+```-sbd```, ```--site-build-dir```: The directory where built site can be found. **Default**: ```build```
+
+#### Environment Variables
+
+```-ev```, ```--environment-variables```: The expressions to be used to set environment variables before external batch file is executed e.g. ```SOME_VARIABLE=some-value```.
+
+### Usage Examples
+#### Example 1
+```bat
+publish-site --site-source-dir "C:\C4InterFlow\Publishers\StaticSite" --output-dir "C:\architecture-as-code-samples-visualiser\e-commerce-platform" --environment-variables "HOMEPAGE=architecture-as-code-samples-visualiser/e-commerce-platform" --site-content-sub-dirs "ECommercePlatform" ".c4s" --site-no-sitemap-sub-dirs ".c4s"
+```
+
+This command will build a static website using a template source code located in ```C:\C4InterFlow\Publishers\StaticSite``` directory and publish it to ```C:\architecture-as-code-samples-visualiser\e-commerce-platform``` directory. 
 
 ## Querying Architecture as Code (AaC)
 
