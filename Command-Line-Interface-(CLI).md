@@ -4,6 +4,7 @@ CLI &nbsp;
 [How‐to guides](https://github.com/SlavaVedernikov/C4InterFlow/wiki/How%E2%80%90to-guides) &nbsp;
 [Quick‐starts](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Quick%E2%80%90starts) &nbsp;
 [Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)  
+---
 
 # Overview
 At the moment it is recommended to created a C# Console Application per Application Architecture project e.g. [DotNetEShop.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/DotNetEShop.Cli) was created specifically for [E-Shop sample .NET application ](https://github.com/dotnet/eShop).  
