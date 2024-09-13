@@ -1,6 +1,7 @@
 Home &nbsp;
 [CLI](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) &nbsp;
 [Samples](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Samples) &nbsp;
+[Q&A](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Q&A) &nbsp;
 [How‐to guides](https://github.com/SlavaVedernikov/C4InterFlow/wiki/How%E2%80%90to-guides) &nbsp;
 [Quick‐starts](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Quick%E2%80%90starts) &nbsp;
 [Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)
@@ -492,6 +493,7 @@ This will select all Interfaces of Software Systems in <code>DotNetEShop</code> 
 Home &nbsp;
 [CLI](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) &nbsp;
 [Samples](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Samples) &nbsp;
+[Q&A](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Q&A) &nbsp;
 [How‐to guides](https://github.com/SlavaVedernikov/C4InterFlow/wiki/How%E2%80%90to-guides) &nbsp;
 [Quick‐starts](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Quick%E2%80%90starts) &nbsp;
 [Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)
