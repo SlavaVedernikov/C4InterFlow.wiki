@@ -3,7 +3,8 @@
 Samples &nbsp;
 [How‐to guides](https://github.com/SlavaVedernikov/C4InterFlow/wiki/How%E2%80%90to-guides) &nbsp;
 [Quick‐starts](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Quick%E2%80%90starts) &nbsp;
-[Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)  
+[Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)
+
 ---
 
 # E-Shop sample (from C# Source Code)
@@ -71,3 +72,14 @@ This sample is using the following C4InterFlow toolchain flow.
 ![C4InterFlow - toolchain flow](https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Samples/TraderX/CSV/C4InterFlow%20-%20toolchain%20flow.png)
 
 Learn more about [TraderX - Excel Catalogue sample](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/TraderX/CSV)
+
+---
+[Home](https://github.com/SlavaVedernikov/C4InterFlow/wiki) &nbsp;
+[CLI](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) &nbsp;
+Samples &nbsp;
+[How‐to guides](https://github.com/SlavaVedernikov/C4InterFlow/wiki/How%E2%80%90to-guides) &nbsp;
+[Quick‐starts](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Quick%E2%80%90starts) &nbsp;
+[Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)
+
+---
+Note: This document is subject to change. Users are encouraged to check back regularly for updates.
