@@ -12,9 +12,9 @@ Q&A &nbsp;
 --- 
 The short answer is **No**.  
  
-C4InterFlow itself is written in C#, but you can write Architecture as Code (AaC) in YAML (or JSON), describing Software Systems written in **any programming languages**. 
+C4InterFlow itself is written in C#, but you can write Architecture as Code (AaC) in **YAML** (or **JSON**), describing Software Systems written in **any programming languages**. 
 
-With a bit of configuration you can however generate a complete AaC in C# or in YAML for Software Systems that are written in C#. Doing so will ensure that AaC can be automatically updated every time your Software System changes.   
+With a bit of configuration you can however generate a complete AaC in **C#** or in **YAML** for Software Systems that are written in C#. Doing so will ensure that AaC can be automatically updated every time your Software System changes.   
 With some extra effort, you could also generate AaC from the source code in **any programming language**.  
 
 Then you can use [Command Line Interface (CLI)](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) to generate C4 Model Architecture Diagrams for any **Scope** and of different **Levels of Detail**.
