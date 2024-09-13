@@ -1,6 +1,7 @@
 [Home](https://github.com/SlavaVedernikov/C4InterFlow/wiki) &nbsp;
 [CLI](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) &nbsp;
 Samples &nbsp;
+[Q&A](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Q&A) &nbsp;
 [How‐to guides](https://github.com/SlavaVedernikov/C4InterFlow/wiki/How%E2%80%90to-guides) &nbsp;
 [Quick‐starts](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Quick%E2%80%90starts) &nbsp;
 [Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)
@@ -77,6 +78,7 @@ Learn more about [TraderX - Excel Catalogue sample](https://github.com/SlavaVede
 [Home](https://github.com/SlavaVedernikov/C4InterFlow/wiki) &nbsp;
 [CLI](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) &nbsp;
 Samples &nbsp;
+[Q&A](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Q&A) &nbsp;
 [How‐to guides](https://github.com/SlavaVedernikov/C4InterFlow/wiki/How%E2%80%90to-guides) &nbsp;
 [Quick‐starts](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Quick%E2%80%90starts) &nbsp;
 [Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)
