@@ -1,6 +1,10 @@
-[Home](https://github.com/SlavaVedernikov/C4InterFlow/wiki)&nbsp;
-[CLI](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI))&nbsp;
-[Samples](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Samples)
+[Home](https://github.com/SlavaVedernikov/C4InterFlow/wiki) &nbsp;
+[CLI](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Command-Line-Interface-(CLI)) &nbsp;
+[Samples](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Samples) &nbsp;
+[How‐to guides](https://github.com/SlavaVedernikov/C4InterFlow/wiki/How%E2%80%90to-guides) &nbsp;
+[Quick‐starts](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Quick%E2%80%90starts) &nbsp;
+[Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)  
+
 
 <div align="center">
     <a href="#"><img src="https://github.com/SlavaVedernikov/C4InterFlow/blob/master/Documentation/Images/Logo%20-%20with%20text%20180x180.png" alt="C4 InterFlow - Logo"></a>
