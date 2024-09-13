@@ -452,3 +452,13 @@ DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisDatabase.I
 DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.UpdateBasket
 DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.UpdateBasketAsync
 ```
+---
+[Home](https://github.com/SlavaVedernikov/C4InterFlow/wiki) &nbsp;
+CLI &nbsp;
+[Samples](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Samples) &nbsp;
+[How‐to guides](https://github.com/SlavaVedernikov/C4InterFlow/wiki/How%E2%80%90to-guides) &nbsp;
+[Quick‐starts](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Quick%E2%80%90starts) &nbsp;
+[Tutorials](https://github.com/SlavaVedernikov/C4InterFlow/wiki/Tutorials)
+
+---
+Note: This document is subject to change. Users are encouraged to check back regularly for updates.
