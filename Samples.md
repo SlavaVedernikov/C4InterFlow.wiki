@@ -13,7 +13,7 @@ Samples &nbsp;
 
 ## Diagrams
 Diagrams (generated and tested with both **C#** and **YAML** AaC) for all **Scope**, **Level of Details**, **Types** and **Formats**.
-- [Diagram files](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/dotnet.eShop.Architecture/Diagrams)
+- [Diagram files](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/DotNetEShop/Diagrams)
 - [Samples Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/dotnet-eshop/)
 
 | Basket API | Catalog API |
