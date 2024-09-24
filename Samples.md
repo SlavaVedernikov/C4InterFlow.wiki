@@ -18,7 +18,7 @@ Diagrams (generated and tested with both **C#** and **YAML** AaC) for all **Scop
 
 | Basket API | Catalog API |
 |:-------:|:-------:|
-| [![E-Shop Sample - Basket Api - Component - C4](https://c4interflow.github.io/architecture-as-code-samples-visualiser/dotnet-eshop/Software%20Systems/Basket%20Api/Component%20-%20C4.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/dotnet-eshop) | [![E-Shop Sample - Basket Api - Component - C4](https://c4interflow.github.io/architecture-as-code-samples-visualiser/dotnet-eshop/Software%20Systems/Catalog%20Api/Component%20-%20C4.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/dotnet-eshop) |
+| [![E-Shop Sample - Basket Api - Component - C4](https://github.com/C4InterFlow/architecture-as-code-samples-visualiser/blob/master/dotnet-eshop/Dot%20Net%20E%20Shop/Software%20Systems/Basket%20Api/Component%20-%20C4%20Static.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/dotnet-eshop) | [![E-Shop Sample - Basket Api - Component - C4](https://github.com/C4InterFlow/architecture-as-code-samples-visualiser/blob/master/dotnet-eshop/Dot%20Net%20E%20Shop/Software%20Systems/Catalog%20Api/Component%20-%20C4.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/dotnet-eshop) |
   
 This sample is using the following C4InterFlow toolchain flow.
 
@@ -34,7 +34,7 @@ Diagrams are generated from **YAML** AaC/BPaC for all **Scope**, **Level of Deta
 - [Diagram files](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/E-Commerce%20Platform/Yaml/Diagrams)
 - [Samples Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/) 🔥🔥🔥
 
-[![E-Commerce Platform Sample - Container - C4](https://github.com/C4InterFlow/architecture-as-code-samples-visualiser/blob/master/e-commerce-platform/ECommercePlatform/Context%20-%20C4%20Static.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/)
+[![E-Commerce Platform Sample - Container - C4](https://github.com/C4InterFlow/architecture-as-code-samples-visualiser/blob/master/e-commerce-platform/E%20Commerce%20Platform/Context%20-%20C4%20Static.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/e-commerce-platform/)
 
 This sample is using the following C4InterFlow toolchain flow (**Business Processes as Code** coming soon).
 
@@ -50,7 +50,7 @@ Diagrams are generated from **YAML** AaC/BPaC for all **Scope**, **Level of Deta
 - [Diagram files](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/Internet%20Banking%20System/Yaml/Diagrams)
 - [Samples Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/internet-banking-system/) 🔥🔥
 
-[![Internet Banking System Sample - Container - C4](https://c4interflow.github.io/architecture-as-code-samples-visualiser/internet-banking-system/Software%20Systems/Container%20-%20C4.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/internet-banking-system)
+[![Internet Banking System Sample - Container - C4](https://github.com/C4InterFlow/architecture-as-code-samples-visualiser/blob/master/internet-banking-system/Big%20Bank%20Plc/Container%20-%20C4.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/internet-banking-system)
 
 This sample is using the following C4InterFlow toolchain flow.
 
@@ -66,7 +66,7 @@ Diagrams are generated from **YAML** AaC/BPaC for all **Scope**, **Level of Deta
 - [Diagram files](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/TraderX/CSV/Diagrams)
 - [Samples Visualiser](https://c4interflow.github.io/architecture-as-code-samples-visualiser/trader-x/) 🔥🔥
 
-[![Internet Banking System Sample - Container - C4](https://c4interflow.github.io/architecture-as-code-samples-visualiser/trader-x/Software%20Systems/Container%20-%20C4.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/trader-x)
+[![Trader X Sample - Container - C4](https://github.com/C4InterFlow/architecture-as-code-samples-visualiser/blob/master/trader-x/Trader%20X%20Example/Container%20-%20C4.svg)](https://c4interflow.github.io/architecture-as-code-samples-visualiser/trader-x)
   
 This sample is using the following C4InterFlow toolchain flow.
 
