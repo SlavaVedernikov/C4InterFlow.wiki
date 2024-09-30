@@ -9,7 +9,11 @@ CLI &nbsp;
 ---
 
 # Overview
-At the moment it is recommended to created a C# Console Application per Application Architecture project e.g. [DotNetEShop.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/DotNetEShop.Cli) was created specifically for [E-Shop sample .NET application ](https://github.com/dotnet/eShop).  
+
+The out of the box CLI can be built from [C4InterFlow.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/C4InterFlow.Cli) project.
+It can be used to generate diagrams from YAML and JSON Architecture as code. See [E-Commerce Platform - Yaml](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/E-Commerce%20Platform/Yaml) sample and [Trader X - Json](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/TraderX/CSV/Architecture/Json) sample.
+
+If your aim is to generate Architecture as Code in C# or YAML from a .NET C# solution or project, then it is recommended to created a C# Console Application per Application Architecture project e.g. [DotNetEShop.Cli](https://github.com/SlavaVedernikov/C4InterFlow/tree/master/Samples/dotnet.eShop/DotNetEShop.Cli) was created specifically for [E-Shop sample .NET application ](https://github.com/dotnet/eShop).  
 
 The Console Application should reference `C4InterFlow.Automation` package.
 
