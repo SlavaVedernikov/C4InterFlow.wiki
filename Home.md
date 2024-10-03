@@ -56,8 +56,7 @@ namespace DotNetEShop.SoftwareSystems
 {
     public partial class BasketApi : ISoftwareSystemInstance
     {
-        private static readonly string ALIAS = "DotNetEShop.SoftwareSystems.BasketApi";
-        public static SoftwareSystem Instance => new SoftwareSystem(ALIAS, "Basket Api")
+        public static SoftwareSystem Instance => new SoftwareSystem(typeof(BasketApi), "Basket Api")
         {
             Description = "",
             Boundary = Boundary.Internal
@@ -116,8 +115,7 @@ namespace DotNetEShop.SoftwareSystems
         {
             public partial class Grpc : IContainerInstance
             {
-                private static readonly string ALIAS = "DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc";
-                public static Container Instance => new Container(DotNetEShop.SoftwareSystems.BasketApi.ALIAS, ALIAS, "Grpc")
+                public static Container Instance => new Container(typeof(Grpc), "Grpc")
                 {
                     ContainerType = ContainerType.None,
                     Description = "",
@@ -202,8 +200,7 @@ namespace DotNetEShop.SoftwareSystems
                 {
                     public partial class BasketService : IComponentInstance
                     {
-                        private static readonly string ALIAS = "DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService";
-                        public static Component Instance => new Component(DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.ALIAS, ALIAS, "Basket Service")
+                        public static Component Instance => new Component(typeof(BasketService), "Basket Service")
                         {
                             ComponentType = ComponentType.None,
                             Description = "",
@@ -284,17 +281,16 @@ namespace DotNetEShop.SoftwareSystems
                         {
                             public partial class GetBasket : IInterfaceInstance
                             {
-                                private static readonly string ALIAS = "DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.GetBasket";
-                                public static Interface Instance => new Interface(DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.ALIAS, ALIAS, "Get Basket")
+                                public static Interface Instance => new Interface(typeof(GetBasket), "Get Basket")
                                 {
                                     Description = "",
                                     Path = "",
                                     IsPrivate = false,
                                     Protocol = "",
-                                    Flow = new Flow(ALIAS)
-                                    	.Use("DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync")
+                                    Flow = new Flow(Interface.GetAlias<GetBasket>())
+                                    	.Use<DotNetEShop.SoftwareSystems.BasketApi.Containers.Data.Components.RedisBasketRepository.Interfaces.GetBasketAsync>()
                                     	.If(@"data is not null")
-                                    		.Use("DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse")
+                                    		.Use<DotNetEShop.SoftwareSystems.BasketApi.Containers.Grpc.Components.BasketService.Interfaces.MapToCustomerBasketResponse>()
                                     	.EndIf(),
                                     Input = "",
                                     InputTemplate = "",
