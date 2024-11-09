@@ -171,9 +171,6 @@ Possible values:
 
 ```-od```, ```--output-dir```: The output directory for the current command. **Default**: Current working directory (**Required**). 
 
-#### Output Sub-Directory
-
-```-osd```, ```--output-sub-dir``` | The sub-directory where the Diagram(s) should be saved.
 
 #### Name Prefix
 
